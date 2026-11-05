@@ -373,3 +373,14 @@ li small.plan,h3 small.plan,h2 small.plan,.k small.plan,b small.plan,td small.pl
 .step.banda.sala .more{color:var(--ambar)}
 .step.banda + .step.banda{margin-top:0}
 @media(max-width:760px){.step.banda{padding-block:64px}}
+
+/* Selector Anual/Mensual de las tarjetas de precios (sin JS: radios hermanos de .plans) */
+.per-in{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.periodo{display:flex;width:max-content;margin:0 auto 22px;padding:4px;border:1px solid var(--pv-linea,#DEDDD6);border-radius:999px;background:var(--pv-luz,#fff);gap:2px}
+.periodo label{cursor:pointer;padding:9px 18px;border-radius:999px;font-size:14px;font-weight:500;color:var(--tinta-2,#5A5852);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.periodo label span{font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--pv-ambar-ink,#8F5F15);background:var(--pv-ambar-luz,#F6EAD2);padding:3px 8px;border-radius:999px}
+#per-anual:checked~.periodo label[for=per-anual],#per-mensual:checked~.periodo label[for=per-mensual]{background:var(--pv-tinta,#171614);color:#fff}
+#per-anual:focus-visible~.periodo label[for=per-anual],#per-mensual:focus-visible~.periodo label[for=per-mensual]{outline:2px solid var(--pv-ambar,#C98A2B);outline-offset:2px}
+.plan .price .p-mensual{display:none}
+#per-mensual:checked~.plans .price .p-anual{display:none}
+#per-mensual:checked~.plans .price .p-mensual{display:inline}

@@ -10,7 +10,7 @@ Datos clave:
 - Archivos: carpetas de trabajo, envío de archivos con marca y solicitudes para que terceros suban material sin cuenta (plan Estudio).
 - Portfolio web público que se monta con las entregas ya hechas, con dominios propios.
 - Sin publicidad, sin comisiones y sin entrenar ninguna IA con el material de los usuarios.
-- Planes: Gratis (15 GB, 2 galerías, sin tarjeta) · Autor (250 GB, 89 € + IVA/año) · Estudio (1 TB, 219 € + IVA/año). Tarifa Fundador para los primeros 50 usuarios de pago.
+- Planes: Gratis (15 GB, 2 galerías, sin tarjeta) · Autor (250 GB, 7,42 €/mes con pago anual (89 €/año + IVA) o 8,95 €/mes con pago mensual) · Estudio (1 TB, 18,25 €/mes con pago anual (219 €/año + IVA) o 22,95 €/mes con pago mensual). Tarifa Fundador para los primeros 50 usuarios de pago.
 - Contacto: hola@positiva.studio · App: https://app.positiva.studio
 
 ## Páginas principales

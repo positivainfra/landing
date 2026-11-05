@@ -113,12 +113,12 @@ for cid, nombre, _, slugs in CATS:
     for s in slugs:
         art = rd(os.path.join(ES, s, 'index.html'))
         e = dict(prev.get(s, {}))
-        nuevo_o_revisado = s not in prev or '17 de octubre de 2026' in art
         e.update(slug=s, titulo=plano(info[s]['h1']), descripcion=plano(info[s]['lede']), categoria=nombre)
         e.setdefault('audiencia', AUDIENCIA_NUEVOS.get(s, 'fotografo'))
-        if nuevo_o_revisado or 'texto' not in e:
-            prosa = re.search(r'<div class="prosa">(.*?)</div>\s*<p class="sello">', art, re.S)
-            e['texto'] = plano(prosa.group(1)) if prosa else e.get('texto', '')
+        # El texto se rehace SIEMPRE desde el artículo publicado: si solo se
+        # refrescaba en los «revisados», el buscador se quedaba con frases viejas.
+        prosa = re.search(r'<div class="prosa">(.*?)</div>\s*<p class="sello">', art, re.S)
+        e['texto'] = plano(prosa.group(1)) if prosa else e.get('texto', '')
         out.append({k: e[k] for k in ('slug', 'titulo', 'descripcion', 'categoria', 'audiencia', 'texto')})
 nuevo = json.dumps(out, ensure_ascii=False, separators=SEP)
 if rd(bp) != nuevo: open(bp, 'w', encoding='utf-8').write(nuevo); cambiados += 1

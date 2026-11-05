@@ -24,7 +24,7 @@ lede='Pixieset es la galería de clientes más extendida, y su suite cubre web, 
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'Pic-Time', 'ShootProof', 'SmugMug', 'Zenfolio'],
 body="""
-<p>Pixieset no es un producto, son cuatro: Client Gallery (las galerías), Website (la web pública), Store (la tienda) y Studio Manager (contratos, facturas y reservas). Cada uno se contrata por separado, y su plan de galerías más habitual, Plus, cuesta 192&nbsp;$/año (16&nbsp;$/mes con facturación anual), con 100&nbsp;GB.</p>
+<p>Pixieset no es un producto, son cuatro: Client Gallery (las galerías), Website (la web pública), Store (la tienda) y Studio Manager (contratos, facturas y reservas). Cada uno se contrata por separado, y su plan de galerías más habitual, Plus, cuesta 16&nbsp;$/mes con facturación anual (192&nbsp;$/año), con 100&nbsp;GB.</p>
 <p>Puedes buscar una alternativa a Pixieset si el vídeo es una parte importante de lo que entregas, si sumar módulos te sale caro, si necesitas un flujo de revisión más allá de las favoritas o si prefieres trabajar en español y pagar en euros. Estas son las opciones que valoraría en 2026.</p>
 
 <h2>Qué alternativa a Pixieset elegir</h2>
@@ -48,8 +48,8 @@ body="""
 <h2>Por qué cambiar (o no) desde Pixieset</h2>
 <p>Los motivos que más pesan al valorar una salida:</p>
 <ul>
-<li><strong>El vídeo es un añadido a un producto de foto.</strong> El plan Basic incluye 30 minutos de vídeo HD; en los planes superiores el vídeo cuenta dentro del almacenamiento, y el 4K está solo en algunos planes superiores, sin detallar cuáles. Cada hora extra de vídeo cuesta 60&nbsp;$/año (5&nbsp;$/mes).</li>
-<li><strong>La suite se paga por piezas.</strong> Galerías, web, tienda y Studio Manager son suscripciones independientes, o la Suite, desde 336&nbsp;$/año (28&nbsp;$/mes con facturación anual), con 100&nbsp;GB de fotos y 1 hora de vídeo.</li>
+<li><strong>El vídeo es un añadido a un producto de foto.</strong> El plan Basic incluye 30 minutos de vídeo HD; en los planes superiores el vídeo cuenta dentro del almacenamiento, y el 4K está solo en algunos planes superiores, sin detallar cuáles. Cada hora extra de vídeo cuesta 5&nbsp;$/mes (60&nbsp;$/año).</li>
+<li><strong>La suite se paga por piezas.</strong> Galerías, web, tienda y Studio Manager son suscripciones independientes, o la Suite, desde 28&nbsp;$/mes con facturación anual (336&nbsp;$/año), con 100&nbsp;GB de fotos y 1 hora de vídeo.</li>
 <li><strong>La revisión se queda en las favoritas.</strong> El cliente marca lo que le gusta y puede añadir notas a sus fotos favoritas; no hemos encontrado en su documentación pública comentarios de vídeo vinculados al fotograma.</li>
 <li><strong>El panel del fotógrafo está en inglés</strong> y se factura en dólares, aunque las galerías que ve el cliente sí pueden configurarse en español.</li>
 <li><strong>El plan gratuito cobra comisión.</strong> Un 15&nbsp;% sobre las ventas de la tienda, que desaparece en los planes de pago.</li>
@@ -78,7 +78,7 @@ body="""
 <li>El almacenamiento va por plan; no hay opción ilimitada.</li>
 <li>Tu marca, la analítica y los comentarios en vídeo empiezan en el plan Autor: el gratuito es para probar.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB.</p>
 <p><strong>No la elegiríamos si:</strong> vendes impresiones desde la galería o necesitas la gestión administrativa en la misma herramienta.</p>
 
 <h2>Pic-Time: mejor para vender impresiones</h2>
@@ -92,12 +92,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>El vídeo va por separado: 30&nbsp;GB en el plan Professional, y ampliarlo cuesta desde 120&nbsp;$/año más (10&nbsp;$/mes con facturación anual).</li>
+<li>El vídeo va por separado: 30&nbsp;GB en el plan Professional, y ampliarlo cuesta desde 10&nbsp;$/mes más con facturación anual (120&nbsp;$/año).</li>
 <li>La selección del cliente empieza en Professional, y el plan gratuito da 10&nbsp;GB que bajan a 3&nbsp;GB a los tres meses, con 1&nbsp;GB de vídeo.</li>
 <li>El panel está en inglés, con traducción automática opcional.</li>
 <li>Indexa tus imágenes para su búsqueda con IA salvo que lo desactives, y su FAQ dice que el modelo puede entrenar con una pequeña parte de ellas.</li>
 </ul>
-<p><strong>Precio:</strong> Professional, 252&nbsp;$/año (21&nbsp;$/mes con facturación anual; 25&nbsp;$/mes con facturación mensual), con 100&nbsp;GB de foto y 30&nbsp;GB de vídeo. Beginner, 84&nbsp;$/año (7&nbsp;$/mes con facturación anual); Advanced, 504&nbsp;$/año (42&nbsp;$/mes con facturación anual).</p>
+<p><strong>Precio:</strong> Professional, 21&nbsp;$/mes con facturación anual (252&nbsp;$/año) o 25&nbsp;$/mes con facturación mensual, con 100&nbsp;GB de foto y 30&nbsp;GB de vídeo. Beginner, 7&nbsp;$/mes con facturación anual (84&nbsp;$/año); Advanced, 42&nbsp;$/mes con facturación anual (504&nbsp;$/año).</p>
 
 <h2>ShootProof: mejor para contratos y facturación</h2>
 <p>ShootProof puede sustituir a Pixieset si lo que te interesa de la suite es Studio Manager: contratos, facturas y pagos vienen con las galerías en el mismo plan, sin contratarlos aparte. Sus planes van por almacenamiento, con foto y vídeo hasta 4K.</p>
@@ -114,7 +114,7 @@ body="""
 <li>No hemos encontrado comentarios sobre vídeo en su documentación pública, y pasar las favoritas a Lightroom es copiar nombres de archivo en un filtro.</li>
 <li>Producto orientado al mercado norteamericano, en inglés y en dólares.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, unos 100&nbsp;$/año (8,33&nbsp;$/mes con facturación anual; 9,99&nbsp;$/mes con facturación mensual), 20&nbsp;GB; Standard, unos 200&nbsp;$/año (16,67&nbsp;$/mes con facturación anual; 19,99&nbsp;$/mes con facturación mensual), 100&nbsp;GB; Professional, unos 320&nbsp;$/año (26,67&nbsp;$/mes con facturación anual; 31,99&nbsp;$/mes con facturación mensual), 1.000&nbsp;GB más 50&nbsp;GB de vídeo. Plan gratuito de 3&nbsp;GB, solo fotos. También ofrece estos planes por número de fotos, al mismo precio.</p>
+<p><strong>Precio:</strong> Starter, 8,33&nbsp;$/mes con facturación anual (unos 100&nbsp;$/año) o 9,99&nbsp;$/mes con facturación mensual, 20&nbsp;GB; Standard, 16,67&nbsp;$/mes con facturación anual (unos 200&nbsp;$/año) o 19,99&nbsp;$/mes con facturación mensual, 100&nbsp;GB; Professional, 26,67&nbsp;$/mes con facturación anual (unos 320&nbsp;$/año) o 31,99&nbsp;$/mes con facturación mensual, 1.000&nbsp;GB más 50&nbsp;GB de vídeo. Plan gratuito de 3&nbsp;GB, solo fotos. También ofrece estos planes por número de fotos, al mismo precio.</p>
 
 <h2>SmugMug: mejor para archivo de fotos sin límite</h2>
 <p>SmugMug es una alternativa a Pixieset cuando el problema es el volumen y no la venta: todos sus planes incluyen subidas de fotografías ilimitadas, con webs de portfolio personalizables. La venta de tus fotos llega en el tercer plan y las herramientas para clientes, en el más caro.</p>
@@ -127,12 +127,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Las herramientas para clientes están solo en el plan más caro (503,88&nbsp;$/año; 41,99&nbsp;$/mes con facturación mensual).</li>
+<li>Las herramientas para clientes están solo en el plan más caro (41,99&nbsp;$/mes con facturación mensual; 503,88&nbsp;$/año).</li>
 <li>Sin plan gratuito: prueba de 14 días.</li>
 <li>No indica límites de vídeo en su página de planes.</li>
 <li>En inglés y en dólares.</li>
 </ul>
-<p><strong>Precio:</strong> cuatro planes de 84, 132, 324 y 503,88&nbsp;$/año pagando mes a mes (7, 11, 27 y 41,99&nbsp;$/mes con facturación mensual); con facturación anual el descuento va del 29 al 38&nbsp;% según el plan.</p>
+<p><strong>Precio:</strong> cuatro planes de 7, 11, 27 y 41,99&nbsp;$/mes con facturación mensual (84, 132, 324 y 503,88&nbsp;$/año pagando mes a mes); con facturación anual el descuento va del 29 al 38&nbsp;% según el plan.</p>
 
 <h2>Zenfolio: mejor para una suite generalista</h2>
 <p>Zenfolio resuelve en un solo producto lo que Pixieset reparte en cuatro: web en todos los planes, galerías, tienda desde Professional y reservas en Advanced. Si la razón para irte es que sumar módulos te sale caro, es la comparación directa.</p>
@@ -147,9 +147,9 @@ body="""
 <ul>
 <li>No hemos encontrado revisión de vídeo por fotograma en su documentación; Basic y Professional se quedan en vídeo HD.</li>
 <li>En inglés y en dólares; sin plan gratuito.</li>
-<li>El plan de entrada, Basic, da 15&nbsp;GB y no tiene tienda; por debajo de Advanced, las reservas son un complemento de 120&nbsp;$/año (10&nbsp;$/mes).</li>
+<li>El plan de entrada, Basic, da 15&nbsp;GB y no tiene tienda; por debajo de Advanced, las reservas son un complemento de 10&nbsp;$/mes (120&nbsp;$/año).</li>
 </ul>
-<p><strong>Precio:</strong> Basic, 84&nbsp;$/año (7&nbsp;$/mes con facturación anual; 9&nbsp;$/mes con facturación mensual), 15&nbsp;GB; Professional, 138&nbsp;$/año (11,50&nbsp;$/mes con facturación anual; 23&nbsp;$/mes con facturación mensual), 150&nbsp;GB; Advanced, 240&nbsp;$/año (20&nbsp;$/mes con facturación anual; 40&nbsp;$/mes con facturación mensual). Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
+<p><strong>Precio:</strong> Basic, 7&nbsp;$/mes con facturación anual (84&nbsp;$/año) o 9&nbsp;$/mes con facturación mensual, 15&nbsp;GB; Professional, 11,50&nbsp;$/mes con facturación anual (138&nbsp;$/año) o 23&nbsp;$/mes con facturación mensual, 150&nbsp;GB; Advanced, 20&nbsp;$/mes con facturación anual (240&nbsp;$/año) o 40&nbsp;$/mes con facturación mensual. Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla pixieset -->
@@ -185,7 +185,7 @@ lede='Pic-Time combina galerías de clientes con una tienda de impresiones y aut
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'Pixieset', 'ShootProof', 'SmugMug', 'Zenfolio'],
 body="""
-<p>Pic-Time es una plataforma de galerías de clientes centrada en la venta de impresiones: incluye tienda conectada a más de 30 laboratorios y automatizaciones de venta en todos sus planes. Su plan Professional cuesta 252&nbsp;$/año (21&nbsp;$/mes con facturación anual), con 100&nbsp;GB para fotos y 30&nbsp;GB para vídeo.</p>
+<p>Pic-Time es una plataforma de galerías de clientes centrada en la venta de impresiones: incluye tienda conectada a más de 30 laboratorios y automatizaciones de venta en todos sus planes. Su plan Professional cuesta 21&nbsp;$/mes con facturación anual (252&nbsp;$/año), con 100&nbsp;GB para fotos y 30&nbsp;GB para vídeo.</p>
 <p>No todos los perfiles necesitan ese ecosistema. Puedes buscar una alternativa a Pic-Time si el vídeo pesa más que las copias en tu negocio, si necesitas contratos y facturación integrados, si prefieres pagar en euros y trabajar con el panel en español, o si estás pagando una tienda que no usas.</p>
 
 <h2>Qué alternativa a Pic-Time elegir</h2>
@@ -209,7 +209,7 @@ body="""
 <h2>Por qué cambiar (o no) desde Pic-Time</h2>
 <p>Los motivos que más aparecen al valorar una salida de Pic-Time:</p>
 <ul>
-<li><strong>El vídeo va aparte y limitado.</strong> El plan Professional incluye 30&nbsp;GB de vídeo; ampliarlo cuesta desde 120&nbsp;$/año más (10&nbsp;$/mes con facturación anual) por 100&nbsp;GB adicionales.</li>
+<li><strong>El vídeo va aparte y limitado.</strong> El plan Professional incluye 30&nbsp;GB de vídeo; ampliarlo cuesta desde 10&nbsp;$/mes más con facturación anual (120&nbsp;$/año) por 100&nbsp;GB adicionales.</li>
 <li><strong>La revisión se queda en la selección.</strong> El cliente puede marcar favoritas y preparar selecciones, pero no hemos encontrado en su documentación pública comentarios de vídeo vinculados al fotograma, como los que ofrecen las herramientas de revisión.</li>
 <li><strong>La selección del cliente empieza en Professional.</strong> En Free y Beginner el cliente no puede enviar selecciones.</li>
 <li><strong>La IA viene activada.</strong> Indexa tus imágenes para su búsqueda con IA salvo que lo desactives, y su FAQ dice que el modelo puede entrenar con una pequeña parte de las imágenes de quienes la tienen activada.</li>
@@ -239,7 +239,7 @@ body="""
 <li>Sin contratos, facturación ni CRM integrados.</li>
 <li>El almacenamiento va por plan; no hay opción ilimitada como en SmugMug.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB.</p>
 <p><strong>No la elegiríamos si:</strong> tu prioridad es vender impresiones desde la galería.</p>
 
 <h2>Pixieset: mejor para tienda y suite completa</h2>
@@ -259,7 +259,7 @@ body="""
 <li>El panel del fotógrafo está en inglés.</li>
 <li>Su acuerdo de tratamiento de datos permite transferencias fuera del EEE, sin compromiso de almacenar en la UE.</li>
 </ul>
-<p><strong>Precio:</strong> Client Gallery Plus, 192&nbsp;$/año (16&nbsp;$/mes con facturación anual; 20&nbsp;$/mes con facturación mensual), con 100&nbsp;GB; Pro, 288&nbsp;$/año (24&nbsp;$/mes con facturación anual; 30&nbsp;$/mes con facturación mensual), con 1&nbsp;TB.</p>
+<p><strong>Precio:</strong> Client Gallery Plus, 16&nbsp;$/mes con facturación anual (192&nbsp;$/año) o 20&nbsp;$/mes con facturación mensual, con 100&nbsp;GB; Pro, 24&nbsp;$/mes con facturación anual (288&nbsp;$/año) o 30&nbsp;$/mes con facturación mensual, con 1&nbsp;TB.</p>
 
 <h2>ShootProof: mejor para contratos y facturación</h2>
 <p>ShootProof puede ser una alternativa a Pic-Time si quieres combinar la entrega de galerías con la gestión administrativa del estudio: contratos, facturas y pagos dentro de la misma plataforma, algo que los planes de Pic-Time no recogen. Sus planes van por almacenamiento, con foto y vídeo hasta 4K.</p>
@@ -276,7 +276,7 @@ body="""
 <li>No hemos encontrado comentarios sobre vídeo en su documentación pública, y pasar las favoritas a Lightroom es copiar nombres de archivo en un filtro.</li>
 <li>Producto orientado al mercado norteamericano, en inglés y en dólares.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, unos 100&nbsp;$/año (8,33&nbsp;$/mes con facturación anual; 9,99&nbsp;$/mes con facturación mensual), 20&nbsp;GB; Standard, unos 200&nbsp;$/año (16,67&nbsp;$/mes con facturación anual; 19,99&nbsp;$/mes con facturación mensual), 100&nbsp;GB; Professional, unos 320&nbsp;$/año (26,67&nbsp;$/mes con facturación anual; 31,99&nbsp;$/mes con facturación mensual), 1.000&nbsp;GB más 50&nbsp;GB de vídeo. Plan gratuito de 3&nbsp;GB, solo fotos. También ofrece estos planes por número de fotos, al mismo precio.</p>
+<p><strong>Precio:</strong> Starter, 8,33&nbsp;$/mes con facturación anual (unos 100&nbsp;$/año) o 9,99&nbsp;$/mes con facturación mensual, 20&nbsp;GB; Standard, 16,67&nbsp;$/mes con facturación anual (unos 200&nbsp;$/año) o 19,99&nbsp;$/mes con facturación mensual, 100&nbsp;GB; Professional, 26,67&nbsp;$/mes con facturación anual (unos 320&nbsp;$/año) o 31,99&nbsp;$/mes con facturación mensual, 1.000&nbsp;GB más 50&nbsp;GB de vídeo. Plan gratuito de 3&nbsp;GB, solo fotos. También ofrece estos planes por número de fotos, al mismo precio.</p>
 
 <h2>SmugMug: mejor para almacenamiento de fotos sin límite</h2>
 <p>SmugMug tiene sentido frente a Pic-Time si tu problema es el volumen: todos sus planes incluyen subidas ilimitadas de fotos, con webs de portfolio personalizables. La venta de tus fotos llega en el tercer plan y las herramientas para clientes, en el más caro.</p>
@@ -289,12 +289,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Las herramientas para clientes están solo en el plan más caro (503,88&nbsp;$/año; 41,99&nbsp;$/mes con facturación mensual).</li>
+<li>Las herramientas para clientes están solo en el plan más caro (41,99&nbsp;$/mes con facturación mensual; 503,88&nbsp;$/año).</li>
 <li>Sin plan gratuito: prueba de 14 días.</li>
 <li>No indica límites de vídeo en su página de planes.</li>
 <li>En inglés y en dólares.</li>
 </ul>
-<p><strong>Precio:</strong> cuatro planes de 84, 132, 324 y 503,88&nbsp;$/año pagando mes a mes (7, 11, 27 y 41,99&nbsp;$/mes con facturación mensual); con facturación anual el descuento va del 29 al 38&nbsp;% según el plan.</p>
+<p><strong>Precio:</strong> cuatro planes de 7, 11, 27 y 41,99&nbsp;$/mes con facturación mensual (84, 132, 324 y 503,88&nbsp;$/año pagando mes a mes); con facturación anual el descuento va del 29 al 38&nbsp;% según el plan.</p>
 
 <h2>Zenfolio: mejor para una suite generalista</h2>
 <p>Zenfolio es una alternativa a Pic-Time para quien prefiere una sola herramienta generalista — web, galerías, tienda y, en Advanced, reservas — antes que la mejor pieza de cada categoría. Lleva más de dos décadas en el mercado.</p>
@@ -309,7 +309,7 @@ body="""
 <li>No hemos encontrado revisión de vídeo por fotograma en su documentación; Basic y Professional se quedan en vídeo HD.</li>
 <li>En inglés y en dólares; sin plan gratuito (prueba).</li>
 </ul>
-<p><strong>Precio:</strong> Basic, 84&nbsp;$/año (7&nbsp;$/mes con facturación anual; 9&nbsp;$/mes con facturación mensual), 15&nbsp;GB; Professional, 138&nbsp;$/año (11,50&nbsp;$/mes con facturación anual; 23&nbsp;$/mes con facturación mensual), 150&nbsp;GB; Advanced, 240&nbsp;$/año (20&nbsp;$/mes con facturación anual; 40&nbsp;$/mes con facturación mensual). Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
+<p><strong>Precio:</strong> Basic, 7&nbsp;$/mes con facturación anual (84&nbsp;$/año) o 9&nbsp;$/mes con facturación mensual, 15&nbsp;GB; Professional, 11,50&nbsp;$/mes con facturación anual (138&nbsp;$/año) o 23&nbsp;$/mes con facturación mensual, 150&nbsp;GB; Advanced, 20&nbsp;$/mes con facturación anual (240&nbsp;$/año) o 40&nbsp;$/mes con facturación mensual. Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla pic-time -->
@@ -322,7 +322,7 @@ faq=[
 ('¿Cuál es la alternativa más parecida a Pic-Time?',
  'Pixieset: galerías de clientes con tienda de impresiones y automatizaciones, dentro de una suite que añade web y gestión de estudio. Es la opción con el solape funcional más alto.'),
 ('¿Qué alternativa a Pic-Time funciona mejor con vídeo?',
- 'Positiva trata fotos y vídeos por igual dentro del mismo almacenamiento y añade revisión de vídeo con comentarios por fotograma en los planes Autor y Estudio. En Pic-Time el vídeo tiene su propio límite (30 GB en el plan Professional, ampliable con un add-on desde 120 $/año, 10 $/mes con facturación anual) y en Pixieset el plan Basic se queda en 30 minutos de vídeo HD.'),
+ 'Positiva trata fotos y vídeos por igual dentro del mismo almacenamiento y añade revisión de vídeo con comentarios por fotograma en los planes Autor y Estudio. En Pic-Time el vídeo tiene su propio límite (30 GB en el plan Professional, ampliable con un add-on desde 10 $/mes con facturación anual, 120 $/año) y en Pixieset el plan Basic se queda en 30 minutos de vídeo HD.'),
 ('¿Qué alternativas tienen la experiencia en español?',
  'Conviene separar panel y galería. Positiva tiene panel, galerías y soporte en español. En Pic-Time y Pixieset las galerías que ve el cliente pueden configurarse en español, pero el panel de trabajo está en inglés (Pic-Time ofrece una traducción automática del panel).'),
 ('¿Hay alternativas a Pic-Time gratuitas?',
@@ -398,7 +398,7 @@ body="""
 <li>Para un envío puntual a alguien distinto cada vez, sin plan ni cuenta, SwissTransfer o WeTransfer son más directos.</li>
 <li>El almacenamiento va por plan, y no hay tienda ni facturación.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
 <p><strong>No la elegiríamos si:</strong> solo haces envíos puntuales, sin nada que presentar, y no quieres abrir una cuenta.</p>
 
 <h2>SwissTransfer: mejor para mandar mucho, gratis</h2>
@@ -413,7 +413,7 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>No hay marca propia: para logo y colores, Infomaniak remite a su producto de pago kDrive, desde 59,88&nbsp;CHF/año (4,99&nbsp;CHF/mes), con 3&nbsp;TB.</li>
+<li>No hay marca propia: para logo y colores, Infomaniak remite a su producto de pago kDrive, desde 4,99&nbsp;CHF/mes (59,88&nbsp;CHF/año), con 3&nbsp;TB.</li>
 <li>Sigue siendo un envío que caduca: no sirve como entrega permanente.</li>
 <li>Sin comentarios, favoritas ni portfolio.</li>
 <li>Su cifrado no es de extremo a extremo, como aclara su propia web.</li>
@@ -436,7 +436,7 @@ body="""
 <li>Sin favoritas, comentarios ni portfolio: es transferencia, no entrega.</li>
 <li>En el plan gratuito, lo que pase de 2&nbsp;GB se envía sin prioridad, por detrás de los envíos de pago.</li>
 </ul>
-<p><strong>Precio:</strong> Pro, 120&nbsp;$/año pagando mes a mes (10&nbsp;$/mes sin permanencia), con un 40&nbsp;% de descuento si pagas el año, y 1&nbsp;TB acumulado. Team se vende en paquetes de 10 a 50 usuarios; su precio no aparece en la página de Smash que hemos consultado. Plan gratuito con envíos de 7 días por defecto (hasta 14).</p>
+<p><strong>Precio:</strong> Pro, 10&nbsp;$/mes sin permanencia (120&nbsp;$/año pagando mes a mes), con un 40&nbsp;% de descuento si pagas el año, y 1&nbsp;TB acumulado. Team se vende en paquetes de 10 a 50 usuarios; su precio no aparece en la página de Smash que hemos consultado. Plan gratuito con envíos de 7 días por defecto (hasta 14).</p>
 
 <h2>Dropbox Transfer: mejor si ya pagas Dropbox</h2>
 <p>Si tu archivo ya vive en Dropbox, Dropbox Transfer es la alternativa a WeTransfer que no añade una suscripción más: manda hasta 100&nbsp;GB por envío en los planes de empresa desde los archivos que ya tienes sincronizados.</p>
@@ -453,7 +453,7 @@ body="""
 <li>Es un envío, no una galería: sin favoritas ni presentación al cliente.</li>
 <li>Para revisar vídeo hace falta <a href="/notas/alternativas-a-dropbox-replay/">Dropbox Replay</a>, que se paga aparte.</li>
 </ul>
-<p><strong>Precio:</strong> incluido en los planes de Dropbox. Plus, 119,88&nbsp;$/año (9,99&nbsp;$/mes con facturación anual), 2&nbsp;TB; Standard, 180&nbsp;$/usuario/año (15&nbsp;$/usuario/mes con facturación anual); Advanced, 288&nbsp;$/usuario/año (24&nbsp;$/usuario/mes con facturación anual).</p>
+<p><strong>Precio:</strong> incluido en los planes de Dropbox. Plus, 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año), 2&nbsp;TB; Standard, 15&nbsp;$/usuario/mes con facturación anual (180&nbsp;$/usuario/año); Advanced, 24&nbsp;$/usuario/mes con facturación anual (288&nbsp;$/usuario/año).</p>
 
 <h2>Google Drive: mejor para trabajar en equipo</h2>
 <p>Google Drive no compite con WeTransfer en el mismo terreno: no es un envío que caduca, sino una carpeta compartida a la que se sigue teniendo acceso. Tiene sentido como alternativa cuando el material está vivo y varias personas entran a él más de una vez.</p>
@@ -471,7 +471,7 @@ body="""
 <li>Descargar una carpeta grande obliga al cliente a pelearse con el ZIP y con los avisos del navegador.</li>
 <li>Sin favoritas, sin comentarios por fotograma y sin portfolio.</li>
 </ul>
-<p><strong>Precio:</strong> 15&nbsp;GB gratis con la cuenta de Google. Los precios de Google One varían por país y no los hemos podido verificar en su web. Google Workspace publica, en su edición estadounidense, Business Starter a 84&nbsp;$ por usuario/año (7&nbsp;$/usuario/mes con facturación mensual), con 30&nbsp;GB; Business Standard, 168&nbsp;$ por usuario/año (14&nbsp;$/mes), con 2&nbsp;TB; y Business Plus, 264&nbsp;$ por usuario/año (22&nbsp;$/mes), con 5&nbsp;TB. El compromiso anual ahorra un 16&nbsp;%.</p>
+<p><strong>Precio:</strong> 15&nbsp;GB gratis con la cuenta de Google. Los precios de Google One varían por país y no los hemos podido verificar en su web. Google Workspace publica, en su edición estadounidense, Business Starter a 7&nbsp;$/usuario/mes con facturación mensual (84&nbsp;$ por usuario/año), con 30&nbsp;GB; Business Standard, 14&nbsp;$/usuario/mes (168&nbsp;$ por usuario/año), con 2&nbsp;TB; y Business Plus, 22&nbsp;$/usuario/mes (264&nbsp;$ por usuario/año), con 5&nbsp;TB. El compromiso anual ahorra un 16&nbsp;%.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla wetransfer -->
@@ -508,7 +508,7 @@ lede='Frame.io es el estándar de la revisión de vídeo en postproducción. Si 
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'Vimeo', 'Dropbox Replay', 'Frame.io'],
 body="""
-<p>Frame.io hace muy bien un trabajo concreto: que un equipo de postproducción comente un corte sobre el fotograma exacto y esos comentarios lleguen al montador. Comentarios de fotograma único, de rango y anotaciones dibujadas encima; panel de comentarios dentro de Premiere Pro; Camera to Cloud desde el rodaje. Su plan Pro cuesta 180&nbsp;$ por miembro al año (15&nbsp;$ por miembro y mes con facturación mensual) más impuestos, con 2&nbsp;TB y hasta 5 miembros.</p>
+<p>Frame.io hace muy bien un trabajo concreto: que un equipo de postproducción comente un corte sobre el fotograma exacto y esos comentarios lleguen al montador. Comentarios de fotograma único, de rango y anotaciones dibujadas encima; panel de comentarios dentro de Premiere Pro; Camera to Cloud desde el rodaje. Su plan Pro cuesta 15&nbsp;$ por miembro y mes con facturación mensual (180&nbsp;$ por miembro al año) más impuestos, con 2&nbsp;TB y hasta 5 miembros.</p>
 <p>Se busca una alternativa, casi siempre, por una de estas razones: el precio por asiento se multiplica cuando cada cliente necesita entrar, la herramienta está pensada para equipos de post y no para presentar un trabajo a un cliente final, o hace falta cubrir también la fotografía y la entrega, no solo la revisión.</p>
 
 <h2>Qué alternativa a Frame.io elegir</h2>
@@ -530,7 +530,7 @@ body="""
 
 <h2>Por qué cambiar (o no) desde Frame.io</h2>
 <ul>
-<li><strong>Se paga por miembro.</strong> 180&nbsp;$ por miembro al año en Pro (15&nbsp;$/mes; hasta 5 miembros) y 300&nbsp;$ en Team (25&nbsp;$/mes; hasta 15). Para un flujo interno tiene sentido; para dar acceso a cada cliente, no.</li>
+<li><strong>Se paga por miembro.</strong> 15&nbsp;$/miembro/mes en Pro (180&nbsp;$/año; hasta 5 miembros) y 25&nbsp;$/miembro/mes en Team (300&nbsp;$/año; hasta 15). Para un flujo interno tiene sentido; para dar acceso a cada cliente, no.</li>
 <li><strong>El destinatario es un profesional de post.</strong> La interfaz asume que quien entra sabe qué es un rango A→B. Un cliente de boda o el responsable de marketing de una marca no siempre viene de ahí.</li>
 <li><strong>Revisar no es entregar.</strong> Frame.io tiene enlaces de revisión y presentaciones con tu marca, pero no una galería de entrega final con portfolio detrás.</li>
 <li><strong>La integración depende de tu editor.</strong> Premiere Pro tiene panel de comentarios. Su guía de la versión 4 dice que DaVinci Resolve «no tendrá soporte en Frame.io V4» (aunque sigue permitiendo llevar a Resolve los comentarios exportados en EDL), y que no se pueden crear proyectos V4 desde el destino de exportación de Final Cut Pro. Los comentarios se exportan en CSV o texto.</li>
@@ -560,7 +560,7 @@ body="""
 <li>Sin plugin nativo para DaVinci Resolve ni Premiere: los marcadores salen en un archivo (EDL o FCPXML) que importas. Los comentarios son de un fotograma, sin rangos ni dibujo, y en vídeo necesitan un plan de pago.</li>
 <li>El almacenamiento va por plan: 250&nbsp;GB o 1&nbsp;TB, sin crecer por miembro.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
 <p><strong>No la elegiríamos si:</strong> tu flujo es de postproducción pura, con varios montadores trabajando dentro de la herramienta.</p>
 
 <h2>Vimeo: mejor para alojar vídeo y hacer marketing con él</h2>
@@ -575,12 +575,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Se paga por asiento: 144&nbsp;$ en Starter, 300&nbsp;$ en Standard y 900&nbsp;$ en Advanced por asiento al año (12, 25 y 75&nbsp;$/mes).</li>
+<li>Se paga por asiento: 12&nbsp;$/asiento/mes en Starter, 25&nbsp;$/asiento/mes en Standard y 75&nbsp;$/asiento/mes en Advanced (144, 300 y 900&nbsp;$/año).</li>
 <li>Según su ayuda, en Starter la revisión es una versión de demostración y los enlaces de revisión adicionales piden Standard o superior (el plan gratuito tiene uno por vídeo).</li>
 <li>Su página de precios incluye descargar los comentarios de revisión, pero no hemos encontrado integración con Premiere, DaVinci Resolve o Final Cut Pro en su documentación oficial.</li>
 <li>Los portfolios son de vídeo: no entregan fotografía.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, 144&nbsp;$ por asiento/año (12&nbsp;$/mes), 2&nbsp;TB; Standard, 300&nbsp;$ (25&nbsp;$/mes), 4&nbsp;TB; Advanced, 900&nbsp;$ (75&nbsp;$/mes), 7&nbsp;TB. El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
+<p><strong>Precio:</strong> Starter, 12&nbsp;$/asiento/mes (144&nbsp;$/año), 2&nbsp;TB; Standard, 25&nbsp;$/asiento/mes (300&nbsp;$/año), 4&nbsp;TB; Advanced, 75&nbsp;$/asiento/mes (900&nbsp;$/año), 7&nbsp;TB. El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
 
 <h2>Dropbox Replay: mejor si tu archivo ya está en Dropbox</h2>
 <p>Dropbox Replay es la alternativa natural a Frame.io para quien ya paga Dropbox: añade revisión de vídeo y de audio sobre los archivos que ya tienes sincronizados, sin mover nada de sitio.</p>
@@ -599,7 +599,7 @@ body="""
 <li>Su documentación solo declara comentarios sincronizados al fotograma («sync-to-frame») desde DaVinci Resolve; fuera de ahí no afirma esa precisión.</li>
 <li>Es revisión de vídeo y audio: no entrega galerías de fotografía ni tiene portfolio.</li>
 </ul>
-<p><strong>Precio:</strong> 120&nbsp;$ por usuario/año (10&nbsp;$/mes con facturación anual; 12&nbsp;$/mes con facturación mensual), <em>más</em> el plan de Dropbox correspondiente — desde 119,88&nbsp;$/año (9,99&nbsp;$/mes con facturación anual) en Plus.</p>
+<p><strong>Precio:</strong> 10&nbsp;$/usuario/mes con facturación anual (120&nbsp;$/usuario/año) o 12&nbsp;$/usuario/mes con facturación mensual, <em>más</em> el plan de Dropbox correspondiente — desde 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año) en Plus.</p>
 
 <h2>Frame.io con Creative Cloud: mejor si ya pagas Adobe</h2>
 <p>Antes de cambiar de herramienta conviene mirar la que ya tienes: cualquier suscriptor de Creative Cloud que entre en Frame.io con su Adobe ID tiene incluidos, sin coste añadido, 100&nbsp;GB de almacenamiento, dos usuarios, cinco proyectos simultáneos y revisores ilimitados, según la página de Frame.io para Creative Cloud. Si el motivo para irte era el precio y trabajas con Adobe, puede que no haga falta irse.</p>
@@ -617,7 +617,7 @@ body="""
 <li>Sigue sin ser una herramienta de entrega final ni de portfolio.</li>
 <li>Su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte en V4 (sí se pueden importar en Resolve los comentarios exportados en EDL).</li>
 </ul>
-<p><strong>Precio:</strong> incluido con Creative Cloud. Los planes de pago de Frame.io son Pro, 180&nbsp;$ por miembro/año (15&nbsp;$/mes) más impuestos, y Team, 300&nbsp;$ (25&nbsp;$/mes); la facturación anual aplica un 13&nbsp;% de descuento cuya cifra exacta no aparece en su tabla pública.</p>
+<p><strong>Precio:</strong> incluido con Creative Cloud. Los planes de pago de Frame.io son Pro, 15&nbsp;$/miembro/mes (180&nbsp;$/año) más impuestos, y Team, 25&nbsp;$/miembro/mes (300&nbsp;$/año); la facturación anual aplica un 13&nbsp;% de descuento cuya cifra exacta no aparece en su tabla pública.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla frame-io -->
@@ -652,7 +652,7 @@ lede='Arcadina lleva años siendo la opción por defecto del fotógrafo español
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'PSPro', 'Pixieset', 'Pic-Time', 'Zenfolio'],
 body="""
-<p>Arcadina es una empresa española, con sede en Alzira (Valencia), que vende tres servicios independientes: <strong>Negocio</strong> (galerías de cliente y tienda, desde 120&nbsp;€/año, 10&nbsp;€/mes con pago anual, impuestos incluidos), <strong>Web</strong> (el portfolio, 96&nbsp;€/año, 8&nbsp;€/mes con pago anual) y <strong>Manager</strong> (reservas, facturación y contratos, desde 96&nbsp;€/año, 8&nbsp;€/mes con pago anual). También los agrupa en Suites, desde 288&nbsp;€/año (24&nbsp;€/mes con pago anual). Todo en castellano, con soporte en castellano y sin comisiones por venta.</p>
+<p>Arcadina es una empresa española, con sede en Alzira (Valencia), que vende tres servicios independientes: <strong>Negocio</strong> (galerías de cliente y tienda, desde 10&nbsp;€/mes con pago anual, 120&nbsp;€/año, impuestos incluidos), <strong>Web</strong> (el portfolio, 8&nbsp;€/mes con pago anual, 96&nbsp;€/año) y <strong>Manager</strong> (reservas, facturación y contratos, desde 8&nbsp;€/mes con pago anual, 96&nbsp;€/año). También los agrupa en Suites, desde 24&nbsp;€/mes con pago anual (288&nbsp;€/año). Todo en castellano, con soporte en castellano y sin comisiones por venta.</p>
 <p>Los motivos habituales para mirar alternativas: el vídeo, que en sus galerías funciona por enlace de YouTube o Vimeo y no como archivo alojado; la suma de planes cuando quieres web <em>y</em> galerías <em>y</em> gestión; y la ausencia de una revisión con comentarios sobre el fotograma cuando entregas vídeo.</p>
 
 <h2>Qué alternativa a Arcadina elegir</h2>
@@ -678,7 +678,7 @@ body="""
 <li><strong>El vídeo no se aloja, se enlaza.</strong> Su documentación de ayuda explica que en las galerías se rellena «la URL del vídeo» desde YouTube o Vimeo, o se conecta una cuenta de Vimeo. Si entregas vídeo, dependes de una plataforma más y de sus reglas.</li>
 <li><strong>La revisión llega hasta el comentario por imagen.</strong> Arcadina tiene favoritas y permite activar que el cliente añada un comentario en las imágenes que selecciona. No hemos encontrado en su documentación oficial comentarios anclados al fotograma de un vídeo.</li>
 <li><strong>Los planes se suman.</strong> Web, Negocio y Manager son productos distintos. Quien quiere portfolio, galerías y facturación paga tres cuotas o una Suite.</li>
-<li><strong>El almacenamiento del plan de entrada es corto para vídeo:</strong> 30&nbsp;GB en Aperture, 10&nbsp;GB en el plan Web. El mayor, Flash, da 1.000&nbsp;GB por 600&nbsp;€/año (50&nbsp;€/mes con pago anual).</li>
+<li><strong>El almacenamiento del plan de entrada es corto para vídeo:</strong> 30&nbsp;GB en Aperture, 10&nbsp;GB en el plan Web. El mayor, Flash, da 1.000&nbsp;GB por 50&nbsp;€/mes con pago anual (600&nbsp;€/año).</li>
 </ul>
 <p>Y el motivo para quedarse, que no es menor: Arcadina hace en castellano, con soporte en castellano y con precios en euros con impuestos incluidos, un conjunto —web, tienda, reservas, contratos, facturación— que casi ninguna alternativa internacional cubre entero. Si tu problema no es el vídeo, cambiar puede costarte más de lo que resuelve.</p>
 
@@ -703,7 +703,7 @@ body="""
 <li>Sin creador de web completo con páginas, blog y formularios: el portfolio muestra tu trabajo, no sustituye a una web corporativa.</li>
 <li>Las galerías admiten JPEG y vídeo H.264 o HEVC; los RAW solo se pueden guardar y enviar desde Archivos, en el plan Estudio.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías. Ojo a la comparación: los precios de Arcadina se publican con impuestos incluidos y los nuestros sin IVA.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías. Ojo a la comparación: los precios de Arcadina se publican con impuestos incluidos y los nuestros sin IVA.</p>
 <p><strong>No la elegiríamos si:</strong> lo que te da de comer es la venta de impresiones o necesitas la gestión administrativa del estudio.</p>
 
 <h2>PSPro: mejor para gestionar el estudio entero en español</h2>
@@ -719,11 +719,11 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Es la opción más cara de la lista: desde 300&nbsp;€/año (25&nbsp;€/mes con pago anual), y sin IVA incluido.</li>
+<li>Es la opción más cara de la lista: desde 25&nbsp;€/mes con pago anual (300&nbsp;€/año), y sin IVA incluido.</li>
 <li>No hemos encontrado en su documentación pública vídeo en galerías ni comentarios del cliente sobre fotografías o fotogramas.</li>
 <li>Tampoco hemos encontrado documentada la ubicación de los datos más allá de «hecho en España» y conformidad con el RGPD.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, 300&nbsp;€/año (25&nbsp;€/mes con pago anual), 300&nbsp;GB y 2 usuarios; Pro, 504&nbsp;€/año (42&nbsp;€/mes con pago anual), 600&nbsp;GB; Studio, 828&nbsp;€/año (69&nbsp;€/mes con pago anual), 1&nbsp;TB. IVA no incluido. Con pago mensual, desde 420&nbsp;€/año (35&nbsp;€/mes).</p>
+<p><strong>Precio:</strong> Starter, 25&nbsp;€/mes con pago anual (300&nbsp;€/año), 300&nbsp;GB y 2 usuarios; Pro, 42&nbsp;€/mes con pago anual (504&nbsp;€/año), 600&nbsp;GB; Studio, 69&nbsp;€/mes con pago anual (828&nbsp;€/año), 1&nbsp;TB. IVA no incluido. Con pago mensual, desde 35&nbsp;€/mes (420&nbsp;€/año).</p>
 
 <h2>Pixieset: mejor para un ecosistema completo con tienda</h2>
 <p>Pixieset es la alternativa internacional más parecida a Arcadina en ambición: galerías, web, tienda y gestión de estudio. La diferencia está en que cada pieza se contrata por separado y en que el panel del fotógrafo está en inglés, aunque la galería que ve tu cliente puede configurarse en español.</p>
@@ -742,7 +742,7 @@ body="""
 <li>La revisión se queda en favoritas de foto.</li>
 <li>Web, tienda y gestión son suscripciones aparte: se suman igual que en Arcadina.</li>
 </ul>
-<p><strong>Precio:</strong> Client Gallery Plus, 192&nbsp;$/año (16&nbsp;$/mes con facturación anual), con 100&nbsp;GB; Pro, 288&nbsp;$/año (24&nbsp;$/mes con facturación anual), con 1&nbsp;TB. Plan gratuito de 3&nbsp;GB con un 15&nbsp;% de comisión en la tienda.</p>
+<p><strong>Precio:</strong> Client Gallery Plus, 16&nbsp;$/mes con facturación anual (192&nbsp;$/año), con 100&nbsp;GB; Pro, 24&nbsp;$/mes con facturación anual (288&nbsp;$/año), con 1&nbsp;TB. Plan gratuito de 3&nbsp;GB con un 15&nbsp;% de comisión en la tienda.</p>
 
 <h2>Pic-Time: mejor para vender impresiones</h2>
 <p>Si de Arcadina lo que más usas es la tienda, Pic-Time es la comparación honesta: su negocio está construido alrededor de la venta de copias, con conexión a más de 30 laboratorios y automatizaciones de campañas incluidas en todos los planes.</p>
@@ -757,10 +757,10 @@ body="""
 <ul>
 <li>Panel en inglés, con traducción automática opcional, y precios en dólares.</li>
 <li>Indexa tus imágenes para su búsqueda con IA salvo que lo desactives.</li>
-<li>El vídeo va aparte: 30&nbsp;GB en Professional, y ampliar cuesta desde 120&nbsp;$/año (10&nbsp;$/mes con facturación anual).</li>
+<li>El vídeo va aparte: 30&nbsp;GB en Professional, y ampliar cuesta desde 10&nbsp;$/mes con facturación anual (120&nbsp;$/año).</li>
 <li>Sin revisión de vídeo por fotograma documentada, y sin gestión administrativa.</li>
 </ul>
-<p><strong>Precio:</strong> Professional, 252&nbsp;$/año (21&nbsp;$/mes con facturación anual), con 100&nbsp;GB de foto y 30&nbsp;GB de vídeo. Plan gratuito de 10&nbsp;GB de foto, que bajan a 3&nbsp;GB a los tres meses, y 1&nbsp;GB de vídeo.</p>
+<p><strong>Precio:</strong> Professional, 21&nbsp;$/mes con facturación anual (252&nbsp;$/año), con 100&nbsp;GB de foto y 30&nbsp;GB de vídeo. Plan gratuito de 10&nbsp;GB de foto, que bajan a 3&nbsp;GB a los tres meses, y 1&nbsp;GB de vídeo.</p>
 
 <h2>Zenfolio: mejor para no sumar módulos</h2>
 <p>Zenfolio propone en una sola suscripción lo que Arcadina reparte entre Web y Negocio: portfolio, galerías de cliente, tienda desde Professional y reservas en Advanced. Es la comparación directa si tu queja es que pagas dos planes para tener web y galerías.</p>
@@ -775,9 +775,9 @@ body="""
 <ul>
 <li>En inglés y en dólares, sin plan gratuito.</li>
 <li>No hemos encontrado revisión de vídeo por fotograma en su documentación; Basic y Professional se quedan en vídeo HD.</li>
-<li>El plan de entrada, Basic, da 15&nbsp;GB y no tiene tienda; por debajo de Advanced, las reservas son un complemento de 120&nbsp;$/año (10&nbsp;$/mes).</li>
+<li>El plan de entrada, Basic, da 15&nbsp;GB y no tiene tienda; por debajo de Advanced, las reservas son un complemento de 10&nbsp;$/mes (120&nbsp;$/año).</li>
 </ul>
-<p><strong>Precio:</strong> Basic, 84&nbsp;$/año (7&nbsp;$/mes con facturación anual; 9&nbsp;$/mes con facturación mensual), 15&nbsp;GB; Professional, 138&nbsp;$/año (11,50&nbsp;$/mes con facturación anual; 23&nbsp;$/mes con facturación mensual), 150&nbsp;GB; Advanced, 240&nbsp;$/año (20&nbsp;$/mes con facturación anual; 40&nbsp;$/mes con facturación mensual). Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
+<p><strong>Precio:</strong> Basic, 7&nbsp;$/mes con facturación anual (84&nbsp;$/año) o 9&nbsp;$/mes con facturación mensual, 15&nbsp;GB; Professional, 11,50&nbsp;$/mes con facturación anual (138&nbsp;$/año) o 23&nbsp;$/mes con facturación mensual, 150&nbsp;GB; Advanced, 20&nbsp;$/mes con facturación anual (240&nbsp;$/año) o 40&nbsp;$/mes con facturación mensual. Hasta el 31 de octubre de 2026 anuncia un descuento en el primer año de los planes anuales.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla arcadina -->
@@ -788,11 +788,11 @@ body="""
 """,
 faq=[
 ('¿Cuál es la alternativa española más parecida a Arcadina?',
- 'PSPro: galerías privadas con venta, web con plantillas, CRM, contratos con firma, agenda y facturación VeriFactu en un solo producto y con soporte en castellano. Es bastante más cara — desde 300 € al año más IVA — y cubre más terreno administrativo.'),
+ 'PSPro: galerías privadas con venta, web con plantillas, CRM, contratos con firma, agenda y facturación VeriFactu en un solo producto y con soporte en castellano. Es bastante más cara — desde 25 €/mes con pago anual (300 €/año) más IVA — y cubre más terreno administrativo.'),
 ('¿Qué alternativa a Arcadina maneja mejor el vídeo?',
  'Positiva: el vídeo se sube a la propia galería y comparte almacenamiento y enlace con las fotografías, y el cliente puede comentar sobre el fotograma exacto. En Arcadina el vídeo de las galerías se añade como URL de YouTube o Vimeo.'),
 ('¿Puedo tener web y galerías sin pagar dos planes?',
- 'En Arcadina, no: Web y Negocio son servicios independientes, aunque las Suites los agrupan con descuento desde 288 €/año (24 €/mes con pago anual). Zenfolio y PSPro incluyen web y galerías en la misma suscripción; en Positiva el portfolio público viene con la cuenta, pero no sustituye a una web con páginas y blog.'),
+ 'En Arcadina, no: Web y Negocio son servicios independientes, aunque las Suites los agrupan con descuento desde 24 €/mes con pago anual (288 €/año). Zenfolio y PSPro incluyen web y galerías en la misma suscripción; en Positiva el portfolio público viene con la cuenta, pero no sustituye a una web con páginas y blog.'),
 ('¿Hay alternativas a Arcadina con plan gratuito?',
  'Arcadina no tiene plan gratuito permanente, solo 30 días de prueba sin tarjeta. Con plan gratuito de verdad: Positiva (15 GB y 2 galerías activas), Pixieset (3 GB, con 15 % de comisión en tienda) y Pic-Time (3 GB de foto y 1 GB de vídeo tras tres meses).'),
 ('¿Dónde están alojados los datos de cada una?',
@@ -813,7 +813,7 @@ lede='Vimeo hace tres cosas a la vez: aloja vídeo, lo publica y permite revisar
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'Frame.io', 'Dropbox Replay', 'Vimeo'],
 body="""
-<p>Vimeo se paga por asiento: 144&nbsp;$ en Starter, 300&nbsp;$ en Standard y 900&nbsp;$ en Advanced por asiento al año (12, 25 y 75&nbsp;$/mes), con 2, 4 y 7&nbsp;TB de almacenamiento. Sus enlaces de revisión — con comentarios de código de tiempo en la línea de tiempo, y la posibilidad de comentar sin cuenta — requieren el plan Standard o superior según su ayuda: en Starter la revisión es una versión de demostración y el plan gratuito tiene un enlace por vídeo.</p>
+<p>Vimeo se paga por asiento: 12&nbsp;$/asiento/mes en Starter, 25&nbsp;$/asiento/mes en Standard y 75&nbsp;$/asiento/mes en Advanced (144, 300 y 900&nbsp;$/año), con 2, 4 y 7&nbsp;TB de almacenamiento. Sus enlaces de revisión — con comentarios de código de tiempo en la línea de tiempo, y la posibilidad de comentar sin cuenta — requieren el plan Standard o superior según su ayuda: en Starter la revisión es una versión de demostración y el plan gratuito tiene un enlace por vídeo.</p>
 <p>Los motivos habituales para buscar otra cosa: pagar un plan de alojamiento y publicación cuando lo único que haces es mandar cortes al cliente; que los comentarios no salgan de Vimeo hacia tu editor; o que la fotografía se quede fuera, porque los portfolios de Vimeo son solo de vídeo.</p>
 
 <h2>Qué alternativa a Vimeo elegir</h2>
@@ -834,7 +834,7 @@ body="""
 
 <h2>Por qué cambiar (o no) desde Vimeo</h2>
 <ul>
-<li><strong>Pagas por asiento y por publicación aunque solo revises.</strong> El precio se calcula por asiento, y los enlaces de revisión solo funcionan desde Standard, a 300&nbsp;$ por asiento al año (25&nbsp;$/mes).</li>
+<li><strong>Pagas por asiento y por publicación aunque solo revises.</strong> El precio se calcula por asiento, y los enlaces de revisión solo funcionan desde Standard, a 25&nbsp;$/asiento/mes (300&nbsp;$/año).</li>
 <li><strong>Los comentarios no llegan a tu editor.</strong> Se pueden descargar, pero no hemos encontrado en su documentación oficial una integración con Premiere, DaVinci Resolve o Final Cut Pro que los lleve al timeline como marcadores.</li>
 <li><strong>La fotografía queda fuera.</strong> Los portfolios de Vimeo son de vídeo, así que una entrega mixta de boda o campaña necesita una segunda herramienta.</li>
 <li><strong>El dominio propio del portfolio no lleva SSL.</strong> Vimeo documenta que no soporta SSL en portfolios con dominio externo, algo que en 2026 se nota en el navegador de cualquiera.</li>
@@ -862,7 +862,7 @@ body="""
 <li>Admite JPEG y vídeo H.264 o HEVC (no reproduce ProRes); no revisa audio suelto.</li>
 <li>El almacenamiento va por plan: 250&nbsp;GB o 1&nbsp;TB, frente a los 2-7&nbsp;TB de Vimeo.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
 <p><strong>No la elegiríamos si:</strong> lo que necesitas es alojar vídeo público para tu web o para redes.</p>
 
 <h2>Frame.io: mejor para postproducción en equipo</h2>
@@ -878,12 +878,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Se paga por miembro: 180&nbsp;$ en Pro (hasta 5) y 300&nbsp;$ en Team (hasta 15) por miembro al año (15 y 25&nbsp;$/mes), más impuestos.</li>
+<li>Se paga por miembro: 15&nbsp;$/miembro/mes en Pro (180&nbsp;$/año; hasta 5) y 25&nbsp;$/miembro/mes en Team (300&nbsp;$/año; hasta 15), más impuestos.</li>
 <li>Su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte en V4 (sí se pueden importar en Resolve los comentarios exportados en EDL).</li>
 <li>Sin portfolio público ni alojamiento de vídeo para incrustar.</li>
 <li>El plan gratuito son 2&nbsp;GB, 2 miembros y 2 proyectos.</li>
 </ul>
-<p><strong>Precio:</strong> Pro, 180&nbsp;$ por miembro/año (15&nbsp;$/mes) más impuestos, 2&nbsp;TB; Team, 300&nbsp;$ (25&nbsp;$/mes), 3&nbsp;TB. La facturación anual aplica un 13&nbsp;% de descuento cuya cifra exacta no aparece en su tabla pública.</p>
+<p><strong>Precio:</strong> Pro, 15&nbsp;$/miembro/mes (180&nbsp;$/año) más impuestos, 2&nbsp;TB; Team, 25&nbsp;$/miembro/mes (300&nbsp;$/año), 3&nbsp;TB. La facturación anual aplica un 13&nbsp;% de descuento cuya cifra exacta no aparece en su tabla pública.</p>
 
 <h2>Dropbox Replay: mejor si tu archivo ya está en Dropbox</h2>
 <p>Replay tiene sentido frente a Vimeo si ya pagas Dropbox y lo que quieres es revisar sin subir el material a un tercer sitio — y si además trabajas con audio, que Vimeo no cubre.</p>
@@ -902,7 +902,7 @@ body="""
 <li>Solo declara comentarios sincronizados al fotograma desde DaVinci Resolve; los marcadores, en Final Cut Pro y After Effects.</li>
 <li>Sin portfolio, sin galerías de fotografía y sin alojamiento público.</li>
 </ul>
-<p><strong>Precio:</strong> 120&nbsp;$ por usuario/año (10&nbsp;$/mes con facturación anual; 12&nbsp;$/mes con facturación mensual), más el plan de Dropbox — desde 119,88&nbsp;$/año (9,99&nbsp;$/mes con facturación anual) en Plus.</p>
+<p><strong>Precio:</strong> 10&nbsp;$/usuario/mes con facturación anual (120&nbsp;$/usuario/año) o 12&nbsp;$/usuario/mes con facturación mensual, más el plan de Dropbox — desde 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año) en Plus.</p>
 
 <h2>Vimeo: mejor para publicar y emitir</h2>
 <p>Merece la pena mirar qué parte de Vimeo estás usando antes de sustituirlo. Si el vídeo que subes acaba incrustado en tu web, en un showcase que enseñas a clientes potenciales o en un directo, ninguna de las alternativas anteriores hace ese trabajo.</p>
@@ -922,7 +922,7 @@ body="""
 <li>Los portfolios con dominio propio no soportan SSL.</li>
 <li>Las cuentas Starter creadas antes del 17 de junio de 2024 conservan un límite de 60 vídeos.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, 144&nbsp;$ por asiento/año (12&nbsp;$/mes), 2&nbsp;TB; Standard, 300&nbsp;$ (25&nbsp;$/mes), 4&nbsp;TB y 5 asientos incluidos; Advanced, 900&nbsp;$ (75&nbsp;$/mes), 7&nbsp;TB y 10 asientos. El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
+<p><strong>Precio:</strong> Starter, 12&nbsp;$/asiento/mes (144&nbsp;$/año), 2&nbsp;TB; Standard, 25&nbsp;$/asiento/mes (300&nbsp;$/año), 4&nbsp;TB y 5 asientos incluidos; Advanced, 75&nbsp;$/asiento/mes (900&nbsp;$/año), 7&nbsp;TB y 10 asientos. El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla vimeo -->
@@ -957,7 +957,7 @@ lede='Dropbox Replay añade revisión de vídeo y audio a los archivos que ya ti
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
 list_names=['Positiva', 'Frame.io', 'Vimeo', 'Dropbox Replay'],
 body="""
-<p>Dropbox Replay no es un plan, es un complemento: 120&nbsp;$ por usuario al año (10&nbsp;$/mes con facturación anual; 12&nbsp;$/mes con facturación mensual) <em>sobre</em> un plan de pago de Dropbox, que es requisito. Sin el complemento, Replay se queda en 4 o 10 archivos según el plan. A cambio trae algo poco común: revisión de audio con calidad sin pérdida, además de vídeo, con archivos de hasta 150&nbsp;GB y 12 horas.</p>
+<p>Dropbox Replay no es un plan, es un complemento: 10&nbsp;$/usuario/mes con facturación anual (120&nbsp;$/usuario/año) o 12&nbsp;$/usuario/mes con facturación mensual <em>sobre</em> un plan de pago de Dropbox, que es requisito. Sin el complemento, Replay se queda en 4 o 10 archivos según el plan. A cambio trae algo poco común: revisión de audio con calidad sin pérdida, además de vídeo, con archivos de hasta 150&nbsp;GB y 12 horas.</p>
 <p>Los motivos habituales para mirar alternativas: que la factura real son dos suscripciones sumadas; que Replay revisa pero no entrega — no hay galería de cliente, ni fotografía, ni portfolio —; y que su documentación solo declara comentarios sincronizados al fotograma desde DaVinci Resolve, algo que en revisión de vídeo no es un detalle menor.</p>
 
 <h2>Qué alternativa a Dropbox Replay elegir</h2>
@@ -978,7 +978,7 @@ body="""
 
 <h2>Por qué cambiar (o no) desde Dropbox Replay</h2>
 <ul>
-<li><strong>El precio real son dos cuotas.</strong> Los 120&nbsp;$ al año del complemento se suman al plan de Dropbox: con Plus a 119,88&nbsp;$/año (9,99&nbsp;$/mes con facturación anual), la cuenta pasa de 240&nbsp;$ anuales por una persona.</li>
+<li><strong>El precio real son dos cuotas.</strong> Los 10&nbsp;$/mes del complemento con facturación anual (120&nbsp;$/año) se suman al plan de Dropbox: con Plus a 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año), la cuenta ronda los 20&nbsp;$/mes por persona (239,88&nbsp;$/año).</li>
 <li><strong>Revisar no es entregar.</strong> Cuando el corte está aprobado, la entrega final al cliente — con tu marca, con las fotografías al lado, con permisos por enlace — sigue siendo otro problema y, normalmente, otra herramienta.</li>
 <li><strong>La fotografía se queda fuera.</strong> Replay es vídeo y audio; una boda o una campaña mixta necesita algo más.</li>
 <li><strong>La precisión depende del editor.</strong> Dropbox documenta que los comentarios entran como marcadores en Final Cut Pro y After Effects, y que desde DaVinci Resolve se sincronizan al fotograma; para el resto de casos no declara el anclaje al fotograma.</li>
@@ -1006,7 +1006,7 @@ body="""
 <li>No es almacenamiento sincronizado: Archivos (plan Estudio) guarda y envía cualquier formato, pero no sustituye a Dropbox como disco de trabajo.</li>
 <li>Admite JPEG y vídeo H.264 o HEVC; el almacenamiento va por plan.</li>
 </ul>
-<p><strong>Precio:</strong> <a href="/precios/">Autor, 89&nbsp;€/año&nbsp;+&nbsp;IVA (o 8,95&nbsp;€/mes), 250&nbsp;GB; Estudio, 219&nbsp;€/año&nbsp;+&nbsp;IVA (o 22,95&nbsp;€/mes), 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
+<p><strong>Precio:</strong> <a href="/precios/">Autor, 7,42&nbsp;€/mes con pago anual (89&nbsp;€/año&nbsp;+&nbsp;IVA) o 8,95&nbsp;€/mes con pago mensual, 250&nbsp;GB; Estudio, 18,25&nbsp;€/mes con pago anual (219&nbsp;€/año&nbsp;+&nbsp;IVA) o 22,95&nbsp;€/mes con pago mensual, 1&nbsp;TB</a>. Plan gratuito de 15&nbsp;GB y 2 galerías.</p>
 <p><strong>No la elegiríamos si:</strong> lo que revisas es audio, o necesitas que la herramienta sea también tu disco sincronizado.</p>
 
 <h2>Frame.io: mejor para postproducción en equipo</h2>
@@ -1021,12 +1021,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Se paga por miembro: 180&nbsp;$ en Pro y 300&nbsp;$ en Team por miembro al año (15 y 25&nbsp;$/mes), más impuestos.</li>
+<li>Se paga por miembro: 15&nbsp;$/miembro/mes en Pro (180&nbsp;$/año) y 25&nbsp;$/miembro/mes en Team (300&nbsp;$/año), más impuestos.</li>
 <li>No revisa audio suelto como producto propio.</li>
 <li>Su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte en V4 (sí se pueden importar en Resolve los comentarios exportados en EDL).</li>
 <li>Sin entrega final con portfolio.</li>
 </ul>
-<p><strong>Precio:</strong> Pro, 180&nbsp;$ por miembro/año (15&nbsp;$/mes) más impuestos, 2&nbsp;TB y hasta 5 miembros; Team, 300&nbsp;$ (25&nbsp;$/mes), 3&nbsp;TB y hasta 15. Plan gratuito de 2&nbsp;GB, o 100&nbsp;GB si eres suscriptor de Creative Cloud.</p>
+<p><strong>Precio:</strong> Pro, 15&nbsp;$/miembro/mes (180&nbsp;$/año) más impuestos, 2&nbsp;TB y hasta 5 miembros; Team, 25&nbsp;$/miembro/mes (300&nbsp;$/año), 3&nbsp;TB y hasta 15. Plan gratuito de 2&nbsp;GB, o 100&nbsp;GB si eres suscriptor de Creative Cloud.</p>
 
 <h2>Vimeo: mejor para alojar y publicar el vídeo</h2>
 <p>Vimeo sustituye a Replay si además de revisar necesitas que el vídeo viva en algún sitio público: el mismo archivo que revisas con enlaces de comentarios se incrusta luego en tu web o entra en un showcase.</p>
@@ -1040,12 +1040,12 @@ body="""
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
-<li>Precio por asiento, y los enlaces de revisión exigen Standard (300&nbsp;$ por asiento/año; 25&nbsp;$/mes) o superior.</li>
+<li>Precio por asiento, y los enlaces de revisión exigen Standard (25&nbsp;$/asiento/mes; 300&nbsp;$/año) o superior.</li>
 <li>Se pueden descargar los comentarios, pero no hemos encontrado integración con editores.</li>
 <li>Sin fotografía ni audio.</li>
 <li>Los portfolios con dominio propio no soportan SSL.</li>
 </ul>
-<p><strong>Precio:</strong> Starter, 144&nbsp;$ por asiento/año (12&nbsp;$/mes); Standard, 300&nbsp;$ (25&nbsp;$/mes); Advanced, 900&nbsp;$ (75&nbsp;$/mes). El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
+<p><strong>Precio:</strong> Starter, 12&nbsp;$/asiento/mes (144&nbsp;$/año); Standard, 25&nbsp;$/asiento/mes (300&nbsp;$/año); Advanced, 75&nbsp;$/asiento/mes (900&nbsp;$/año). El desglose entre facturación mensual y anual no aparece en su tabla pública.</p>
 
 <h2>Dropbox Replay: mejor para revisar audio sin salir de tu archivo</h2>
 <p>Conviene mirar qué te está dando Replay antes de sustituirlo. Si revisas audio, o si el material ya está sincronizado en Dropbox y moverlo a otra plataforma implica volver a subirlo todo, el complemento sigue teniendo su lugar.</p>
@@ -1063,7 +1063,7 @@ body="""
 <li>Sin el complemento, tope de 4 o 10 archivos según el plan.</li>
 <li>Sin galerías de fotografía, sin entrega final y sin portfolio.</li>
 </ul>
-<p><strong>Precio:</strong> 120&nbsp;$ por usuario/año (10&nbsp;$/mes con facturación anual; 12&nbsp;$/mes con facturación mensual), más el plan de Dropbox: Plus desde 119,88&nbsp;$/año (9,99&nbsp;$/mes con facturación anual), Standard 180&nbsp;$/usuario/año (15&nbsp;$/usuario/mes con facturación anual).</p>
+<p><strong>Precio:</strong> 10&nbsp;$/usuario/mes con facturación anual (120&nbsp;$/usuario/año) o 12&nbsp;$/usuario/mes con facturación mensual, más el plan de Dropbox: Plus desde 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año), Standard 15&nbsp;$/usuario/mes con facturación anual (180&nbsp;$/usuario/año).</p>
 
 <h2>Comparativa de datos</h2>
 <!-- @tabla dropbox-replay -->
@@ -1073,7 +1073,7 @@ body="""
 """,
 faq=[
 ('¿Cuánto cuesta realmente Dropbox Replay?',
- 'El complemento son 120 $ por usuario al año (10 $/mes con facturación anual), pero exige un plan de pago de Dropbox por debajo. Con Dropbox Plus a 119,88 $/año (9,99 $/mes con facturación anual), el coste real de una sola persona supera los 240 $ anuales.'),
+ 'El complemento son 10 $/usuario/mes con facturación anual (120 $/usuario/año), pero exige un plan de pago de Dropbox por debajo. Con Dropbox Plus a 9,99 $/mes con facturación anual (119,88 $/año), el coste real de una sola persona ronda los 20 $/mes (239,88 $/año).'),
 ('¿Qué alternativa permite comentar sobre el fotograma exacto?',
  'Positiva y Frame.io lo documentan explícitamente, y Frame.io añade comentarios de rango y anotaciones dibujadas. Vimeo trabaja con código de tiempo. En la documentación oficial de Replay solo aparece para los comentarios hechos desde DaVinci Resolve.'),
 ('¿Hay alguna alternativa que revise audio?',
