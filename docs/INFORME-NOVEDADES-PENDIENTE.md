@@ -1,71 +1,91 @@
-# Informe de impacto · lote 2a59b6c → 783e41b (desplegado a 17/10/2026)
+# Informe de impacto · lote 783e41b → c3e5c4c (desplegado a 23/11/2026)
 
-627 commits en main. Publicadas **27 entradas** en `/novedades/` (6 de septiembre y 21 de octubre),
-con la fecha del merge a main como fecha de despliegue.
+Publicadas en `/novedades/` **20 entradas nuevas** (8 de octubre y 12 de noviembre, contando la de
+reels del 23/11). Fecha de cada entrada = fecha de despliegue a producción según los partes del repo
+(`DESPLIEGUE-*.md`, commits «Parte… EN PRODUCCIÓN», `PROMPTS-DISENOS-V2.md`).
 
-Esta vez, por petición expresa de Rodrigo, el soporte **sí se ha editado desde este flujo**:
-12 artículos nuevos, unos 40 revisados, y la categoría nueva «Archivos y solicitudes» (05).
-El índice, los raíles, las migas, el buscador y las tarjetas «Seguir leyendo» salen ahora de
-`scripts/soporte-indice.py` (fuente única del orden de categorías y artículos).
+Ojo con el rango para la próxima vez: `git log --first-parent` NO ve lo que entró en main por el
+segundo padre de `f5f284c` (merge de main en feat/borrado-cuenta-admin, 02/11): V2-4e, v2-4l/4n y el
+lote pequeño del 01–02/11. Hay que leer también `783e41b..f5f284c^2`.
 
-Artículos nuevos: archivos-y-carpetas, que-ve-quien-recibe-tu-enlace, seleccionar-varios-archivos,
-borrar-y-archivar-archivos, pedir-archivos, subir-a-una-solicitud, archivos-recibidos,
-crear-galeria-desde-archivos, versiones-de-un-video, comparar-versiones,
-revisor-idioma-de-la-galeria, idioma-del-panel. `compartir-un-archivo-suelto` se reescribe como
-«Cómo compartir un archivo o una carpeta» (misma URL) y pasa a Archivos y solicitudes.
+Este flujo NO ha tocado `/soporte/`. La landing sí se ha corregido (abajo).
 
-Corregido en la landing: /archivos/ decía que las solicitudes llevan «contraseña opcional».
-No la llevan (el código no la tiene); sí la llevan los enlaces de lo que compartes.
+## Corregido ya en la landing
+- /galerias/ y /en/client-galleries/: «Siete portadas» → nueve.
+- /revision-video/, /en/video-review/ y la tabla Positiva vs Arcadina: Vitrina, Cartel y Estreno ya no
+  se eligen; los diseños de vídeo que se ofrecen son Integrados, Pantalla completa, Montaje y Videoteca.
 
-## Posible bug de la app (para Claude Code en SHOWCASEBRAIN)
+## Pendiente en la landing (decisión de Rodrigo)
+- «hasta 150 GB por archivo» (solicitudes) en positiva-vs-dropbox y positiva-vs-google-drive (ES y EN) y
+  en las alternativas EN (dropbox-replay, vimeo, wetransfer, frame-io, pic-time, pixieset). El límite
+  real es ~928 GiB desde el 20/11. Decidir qué cifra se anuncia.
+- /freelance/: «cuatro páginas con tu nombre»: en Autor y Estudio se pueden ocultar y reordenar.
 
-- Crear galería desde Archivos con el plan Gratis al límite: el diálogo probablemente muestra
-  el código crudo «limite_de_galerias» (`DialogoCrearGaleria.tsx` imprime `err.message` en vez
-  del texto traducido de `createGallery` en `data.ts`). El artículo no cita el mensaje.
+## Artículos de soporte a revisar (afirmación concreta)
 
-## A verificar en pantalla
+Diseño de galería (21–30/10, 01/11)
+- **disenos-de-galeria** — el más desfasado: «Catálogo de las siete portadas» (son nueve, con Banda y
+  Aire); «Al pulsar sobre una opción el cambio se guarda de inmediato» (la previa guarda con «Guardar»);
+  «Solo tres portadas reproducen el clip: Overlay, Foto Top y Magazine» (también Editorial, Split y
+  Cartel); Cartel «Es la única en la que puedes elegir el tamaño de la fotografía» (también Editorial y
+  Banda); faltan entrada del hero, peso del título, ajustes por portada, cuadrícula por momento, espacio y
+  tamaño; Overlay ajusta ya el color del título sobre fotos claras.
+- **disenos-de-video** — «Vitrina (por defecto)» (en galerías nuevas es Integrados); «Los seis diseños
+  disponibles» (Vitrina, Cartel y Estreno ya no se ofrecen); el alta ya no trae selector de vídeo.
+- **momentos** y **subir-fotos-y-videos** — «Un vídeo no entra en ningún momento… un momento agrupa
+  fotografías y solo fotografías»: FALSO desde el 22/10.
+- **orden-de-las-fotos** — «No ordena los vídeos… pestaña Vídeos»: con Integrados se intercalan; falta
+  «Ordenar» en la previa.
+- **los-pasos-de-una-galeria**, **crear-tu-primera-galeria**, **crear-una-galeria** — pestaña Vídeos,
+  «se guarda de inmediato», previa, selector de vídeo del alta.
+- **tema-y-tipografia** — el bloque avanzado tiene ahora también «Peso del título»; falta Estilo en la previa.
 
-Archivos
-1. Enlaces `/f/` antiguos: una nota dice que volver a compartir da un enlace nuevo; el código
-   reactiva el mismo. El artículo sigue al código y dice que esos enlaces no admiten contraseña.
-2. En la vista «Archivados», el botón de lote sigue diciendo «Archivar» aunque restaura.
-3. Lo archivado dentro de una carpeta compartida puede seguir visible por su enlace.
-4. Renombrar una carpeta compartida quizá no cambia el nombre que ve quien la recibe.
-5. Si el plan Gratis tiene Archivos (los artículos dicen «en los demás planes» sin concretar).
-6. La tarjeta genérica de vista previa para estudios con marca blanca.
+Revisión y avisos (21/10, 15/11)
+- **caducidad-de-galeria** — «Tu cliente no recibe ninguno»: falso si hay cliente marcado en Datos.
+- **comentarios-en-el-panel**, **favoritas-del-cliente** — avisos al cliente y a los participantes del
+  hilo; dónde se apunta el email del cliente (bloque Cliente de Datos).
+- **como-funciona-la-revision**, **revisor-marcar-y-comentar-fotos**, **revisor-comentar-video** — falta
+  la aprobación por pieza; revisor-comentar-video solo describe el botón de la barra y la tecla C, falta
+  el botón grande «Comentar en…» bajo el vídeo.
 
-Solicitudes
-7. El contador de la pestaña «Solicitudes» es por navegador (lo dice el artículo).
-8. Qué ve quien está subiendo cuando cierras la solicitud.
-9. Días tras los que una subida a medias empieza de cero (el artículo dice «varios días»).
-10. «Esta solicitud no acepta archivos ahora mismo»: según el código sale cuando el plan ya no
-    incluye solicitudes; el artículo para quien sube lo explica como que la cuenta no puede recibir.
+Portfolio (21/10)
+- **perfil-publico** — «siempre las mismas cuatro páginas»: falso en Autor y Estudio; «Portfolio →
+  Diseño» ahora es la raíz «Portfolio».
+- **portfolio**, **el-panel-por-dentro** — Páginas y Biblioteca con página propia.
 
-Panel y galerías
-11. activa-o-publica habla de galerías archivadas «por inactividad»; el código bloquea el
-    interruptor para el estado que el panel llama «Desactivada». ¿Es lo mismo?
-12. Una galería nueva sigue Branding «mientras no le cambies el tema»: confirmar que tocar un
-    campo del tema fija el resto.
+Vídeo compartido e insertado (15/11)
+- No hay artículo. **enlace-de-cliente**, **permisos-de-descarga**, **revocar-un-enlace**: falta que el
+  cliente puede crear un enlace /v/ por vídeo (encendido por defecto) y cómo se revoca o se apaga.
 
-Subida y versiones
-13. Desde el 05/10 la cola solo muestra errores conocidos o «Error de subida»: confirmar con un
-    HEIC y con la cuota llena.
-14. Que «Previsualizar» abre la galería en modo fotógrafo (donde salen «Comparar» y liberar versión).
-15. subir-fotos-y-videos pone los partidos de fútbol como ejemplo de bloqueo de operadoras:
-    quitarlo si no se quiere decir en público.
+Archivos (15/11)
+- **compartir-un-archivo-suelto** — botón visible «Compartir esta carpeta»; «Reemplazar archivo…»
+  mantiene el enlace (ningún artículo lo cuenta).
+- **que-ve-quien-recibe-tu-enlace** — «En el móvil, este botón queda fijo al pie»: la barra va ahora
+  arriba; lista de 50 en 50 con «Mostrar más».
 
-Revisión
-16. El filtro «Abiertos / Todos / Resueltos» también en la revisión de fotos, y el punto atenuado
-    del comentario resuelto.
-17. El selector ES / EN oculto en la cabecera de la revisión de vídeo en móvil.
+Subidas y borrados (02/11, 15/11, 20/11, 21/11)
+- **subida-interrumpida**, **archivos-que-no-suben** — recuadro «Subida fallida» con Eliminar/Volver a subir.
+- **subir-a-una-solicitud** — «un solo archivo de más de 150 GiB»: ahora ~928 GiB y otro texto de error.
+- **borrar-una-galeria** — caso del borrado a medias («La galería no se ha borrado: quedan…»); cerrar la
+  pestaña ya no deja fotos rotas.
+- **galeria-lenta** — galerías muy largas en iPhone.
 
-Diseño y marca
-18. Selector S/M/L debajo de portada y cuadrícula; aviso de «Limpiar títulos» al abrir la galería;
-    galerías anteriores al 15/10 con Playfair Display e Inter.
+Cuenta (15/11)
+- Hueco: ningún artículo explica la sección Seguridad (cambiar contraseña, cerrar todas las sesiones).
 
-Cuenta
-19. La barra de almacenamiento en «Cuenta y facturación» en todos los planes, y la casilla del
-    correo diario de descargas en Gratis (en el código no hay filtro de plan en la casilla).
-20. «un enlace corto» en la intro de «Descargas sueltas»: no está claro a qué se refiere.
+Ayuda contextual y planes (16/11)
+- **analitica** — «Sin uno de esos dos planes, el paso Analítica no aparece… No se muestra con un aviso
+  de plan: no está»: FALSO, en Gratis aparece en gris con candado y «Autor».
+- **los-pasos-de-una-galeria**, **el-panel-por-dentro** — paso Analítica en gris; botón «Ayuda» en la barra.
+- **pedir-archivos**, **archivos-y-carpetas** — en Gratis y Autor ahora sale una línea explicando que es
+  del plan Estudio, no solo desaparece.
+- Los 68 «?» del panel apuntan a slugs de `frontend/src/ayuda/slugsSoporte.json`: no renombrar artículos.
 
-Pendiente fuera de este lote: la tanda 2 de octubre (cliente, avisos y aprobaciones) no está en main.
+iPhone (16/11)
+- **permisos-de-descarga**, **no-puedo-descargar** — falta todo el caso iOS: guardar en Fotos por tandas,
+  vídeo de más de 200 MB a Archivos.
+
+## Sin publicar, por confirmar
+- Arreglo de la contraseña del enlace (abrir una galería con contraseña ya no gastaba intentos; tope 5→20):
+  en producción como tarde el 15/11, sin parte con fecha. Si Rodrigo lo confirma, entrada «Arreglo».
+- Borrado de cuenta: solo en /paneladmin; el panel sigue diciendo que no es autoservicio.

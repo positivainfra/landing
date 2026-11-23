@@ -9,6 +9,7 @@ Datos clave:
 - Revisión de vídeo: comentarios anclados al fotograma exacto, rondas de revisión, y exportación de los comentarios como marcadores en EDL (DaVinci Resolve) y FCPXML (Final Cut Pro).
 - Archivos: carpetas de trabajo, envío de archivos con marca y solicitudes para que terceros suban material sin cuenta (plan Estudio).
 - Portfolio web público que se monta con las entregas ya hechas, con dominios propios.
+- Reels para Instagram: un vídeo vertical 1080×1920 hecho con 3 a 20 fotos de una galería, con plantillas (Pase en todos los planes; Díptico, Collage y Mosaico en Estudio), que se pasa al móvil con un QR.
 - Sin publicidad, sin comisiones y sin entrenar ninguna IA con el material de los usuarios.
 - Planes: Gratis (15 GB, 2 galerías, sin tarjeta) · Autor (250 GB, 7,42 €/mes con pago anual (89 €/año + IVA) o 8,95 €/mes con pago mensual) · Estudio (1 TB, 18,25 €/mes con pago anual (219 €/año + IVA) o 22,95 €/mes con pago mensual). Tarifa Fundador para los primeros 50 usuarios de pago.
 - Contacto: hola@positiva.studio · App: https://app.positiva.studio
@@ -21,6 +22,7 @@ Datos clave:
 - [Revisión de fotografías](https://positiva.studio/revision-foto/): favoritas y comentarios del cliente, exportables a Lightroom.
 - [Archivos y solicitudes](https://positiva.studio/archivos/): almacenamiento, envío y solicitud de archivos a terceros sin cuenta (plan Estudio).
 - [Portfolio](https://positiva.studio/portfolio/): web pública montada con las entregas.
+- [Reels](https://positiva.studio/reels/): reels para Instagram con las fotos de una galería.
 - [Precios](https://positiva.studio/precios/): planes y almacenamiento, en euros.
 - [Para profesionales freelance](https://positiva.studio/freelance/)
 - [Para fotógrafos y videógrafos de bodas](https://positiva.studio/bodas/)
@@ -51,6 +53,7 @@ Positiva is also available in English (the app, the client galleries and these p
 - [Photo proofing](https://positiva.studio/en/photo-proofing/): client favorites and comments, exportable to Lightroom Classic.
 - [File sharing and file requests](https://positiva.studio/en/file-sharing/)
 - [Portfolio website](https://positiva.studio/en/portfolio-website/)
+- [Instagram Reels](https://positiva.studio/en/instagram-reels/): vertical Reels made from a gallery's photos.
 - [Pricing](https://positiva.studio/en/pricing/): Free, Author and Studio plans, in euros excl. VAT.
 - [For freelancers](https://positiva.studio/en/freelancers/) · [For wedding photographers](https://positiva.studio/en/wedding-photographers/) · [For video production companies](https://positiva.studio/en/video-production-companies/)
 - [About us](https://positiva.studio/en/about/): who builds Positiva and why.

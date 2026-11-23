@@ -4,8 +4,8 @@ descripcion: Positiva tiene tres planes —Gratis, Autor y Estudio— que se dif
 categoria: cuenta
 audiencia: fotografo
 orden: 10
-actualizado: 24 de agosto de 2026
-relacionados: [almacenamiento, ampliar-almacenamiento, cambiar-de-plan]
+actualizado: 23 de noviembre de 2026
+relacionados: [almacenamiento, ampliar-almacenamiento, cambiar-de-plan, crear-un-reel]
 ---
 
 Positiva tiene tres planes: **Gratis**, **Autor** y **Estudio**. Las tablas de esta página recogen el precio, el almacenamiento y las funciones de cada uno, y sirven tanto para decidir el plan con el que empezar como para comprobar qué cambia al pasar de uno a otro.
@@ -37,11 +37,14 @@ Si lo único que necesitas es más espacio, no hace falta subir de plan: el alma
 | Revisión de vídeo, con comentarios sobre el código de tiempo | No | Sí | Sí |
 | Exportación de marcadores a DaVinci Resolve y Final Cut | No | Sí | Sí |
 | Vídeo en tu web pública | No | Sí | Sí |
+| Insertar tus vídeos en otra web | No | Sí | Sí |
 | Analítica de galerías | No | Sí | Sí |
 | Varias marcas por estudio | No | No | Sí |
 | Rondas de revisión | No | No | Sí |
 | Dominio propio | No | No | Sí |
 | Solicitudes de archivos: un enlace para que otros te suban material | No | No | Sí |
+| Reels para Instagram, con la plantilla Pase | Sí, con la marca de Positiva | Sí | Sí |
+| Reels con todas las plantillas (Díptico, Collage y Mosaico) | No | No | Sí |
 
 :::aviso El dominio propio no es autoservicio
 El dominio propio está incluido en el plan Estudio, pero guardarlo en el panel no lo activa. La configuración se realiza de forma manual y tarda entre 24 y 48 horas desde que se solicita. Ten en cuenta ese margen si tienes una entrega con fecha comprometida. Consulta [Cómo usar tu propio dominio](/soporte/es/dominio-propio/).

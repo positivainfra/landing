@@ -384,3 +384,7 @@ li small.plan,h3 small.plan,h2 small.plan,.k small.plan,b small.plan,td small.pl
 .plan .price .p-mensual{display:none}
 #per-mensual:checked~.plans .price .p-anual{display:none}
 #per-mensual:checked~.plans .price .p-mensual{display:inline}
+
+/* Reel vertical (página /reels/) */
+.movil{width:min(300px,72vw);aspect-ratio:9/16;margin:clamp(36px,5vw,60px) auto 0;border-radius:30px;overflow:hidden;border:7px solid var(--tinta,#171614);background:#000;box-shadow:0 40px 80px -40px rgba(23,22,20,.6)}
+.movil video{width:100%;height:100%;object-fit:cover;display:block}

@@ -93,6 +93,7 @@ document.addEventListener('click', function (e) {
     </div>
     <a href="/archivos/">Archivos</a>
     <a href="/portfolio/">Portfolio</a>
+    <a href="/reels/">Reels</a>
     <div class="dd">
       <button class="dd-b" type="button" aria-expanded="false" aria-controls="dd-casos">Casos de uso<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="dd-p" id="dd-casos">
@@ -117,6 +118,7 @@ document.addEventListener('click', function (e) {
   <a href="/revision-foto/">Revisión de fotos</a>
   <a href="/archivos/">Archivos</a>
   <a href="/portfolio/">Portfolio</a>
+  <a href="/reels/">Reels para Instagram</a>
   <a href="/precios/">Precios</a>
   <span class="sub">Casos de uso</span>
   <a class="sm" href="/freelance/">Freelance</a>
@@ -172,8 +174,9 @@ document.addEventListener('click', function (e) {
 <h2 id="pasos">Pasos</h2>
 <h3 id="1-suelta-los-archivos-en-la-galeria">1. Suelta los archivos en la galería</h3>
 <p>Dispones de tres zonas donde soltarlos, y las tres inician la subida:</p>
-<ul><li>La <strong>zona de subida</strong>. También puedes pulsar sobre ella para seleccionar los archivos desde tu equipo.</li><li>La <strong>rejilla</strong> de lo que ya has subido.</li><li>El <strong>chip de un momento</strong>. Los archivos que sueltes ahí entran ya clasificados en ese momento.</li></ul>
-<aside class="nota nota-aviso"><b>Los vídeos no entran en ningún momento</b><p>Un vídeo queda siempre fuera de los momentos, con independencia de dónde lo sueltes, incluso sobre el chip de un momento. Los momentos agrupan fotografías; los vídeos se ordenan en una lista aparte.</p></aside>
+<ul><li>La <strong>zona de subida</strong>. También puedes pulsar sobre ella para seleccionar los archivos desde tu equipo.</li><li>La <strong>rejilla</strong> de lo que ya has subido.</li><li>El <strong>chip de un momento</strong>. Los archivos que sueltes ahí entran ya clasificados en ese momento, vídeos incluidos.</li></ul>
+<p>Lo que sueltas en la zona de subida o en la rejilla va al momento cuyo chip tengas seleccionado; encima de la zona de subida se lee, por ejemplo, <strong>Lo que subas aquí va a «Ceremonia».</strong> Si estás en <strong>«Todo»</strong>, queda sin momento y podrás asignarlo después.</p>
+<aside class="nota nota-aviso"><b>Que tu cliente vea un vídeo dentro de su momento depende de dónde van los vídeos</b><p>En el panel, un vídeo entra en un momento igual que una fotografía. Tu cliente lo ve en ese momento, entre las fotografías, si la galería tiene los vídeos <strong>«Integrados»</strong>; con <strong>«En su pestaña»</strong>, los ve en su propia vista. Consulta <a href="/soporte/es/momentos/">Cómo organizar las fotografías por momentos</a>.</p></aside>
 <h3 id="2-deja-que-la-cola-llegue-a-cero">2. Deja que la cola llegue a cero</h3>
 <p>Se suben <strong>cinco archivos a la vez</strong> y el resto espera en cola. No hay límite de archivos por tanda: el proceso se ha verificado con 673 fotografías y 2,3 GB correspondientes a una boda completa en una sola sesión.</p>
 <p>La velocidad depende de la <strong>velocidad de subida de tu conexión</strong> a internet.</p>
@@ -191,15 +194,16 @@ document.addEventListener('click', function (e) {
 <h3 id="5-marca-la-portada">5. Marca la portada</h3>
 <p>Selecciona <strong>una sola fotografía</strong> y pulsa <strong>«Marcar como portada»</strong>, que pasa a <strong>«Quitar portada»</strong> si ya lo era. Este botón exige una única selección y solo admite fotografías.</p>
 <p>Si lo que quieres es que la portada sea un <strong>clip de vídeo</strong>, se elige en el paso <strong>Diseño</strong>, sección <strong>Portada de la galería</strong>. Consulta <a href="/soporte/es/disenos-de-galeria/">Los diseños de galería</a>.</p>
-<h3 id="6-ordena-las-fotografias-dentro-de-cada-momento">6. Ordena las fotografías dentro de cada momento</h3>
-<p>Arrastra las fotografías hasta la posición que quieras darles. El orden que fijes aquí manda sobre cualquier otro criterio. Si prefieres no colocarlas a mano, el paso <strong>Diseño</strong> ofrece ordenarlas por hora de toma o por nombre de archivo: consulta <a href="/soporte/es/orden-de-las-fotos/">En qué orden ve tu cliente las fotografías</a>.</p>
-<p>Los vídeos también se ordenan arrastrándolos, dentro de la pestaña <strong>«Vídeos»</strong>. Mientras no muevas ninguno, salen en el orden en que los subiste; una vez reordenados, los que subas después se colocan al final.</p>
+<h3 id="6-ordena-las-fotografias-dentro-de-cada-momento">6. Ordena las fotografías y los vídeos dentro de cada momento</h3>
+<p>Arrastra las piezas hasta la posición que quieras darles: fotografías y vídeos se ordenan juntos, en la misma fila. El orden que fijes aquí manda sobre cualquier otro criterio. Si prefieres no colocarlas a mano, el paso <strong>Diseño</strong> ofrece ordenarlas por hora de toma o por nombre de archivo, y ese criterio también coloca los vídeos entre las fotografías: consulta <a href="/soporte/es/orden-de-las-fotos/">En qué orden ve tu cliente las fotografías</a>.</p>
+<p>Solo se reordena dentro de un mismo momento, o dentro de <strong>«Sin momento»</strong>. Para llevar una pieza a otro momento, suéltala sobre su chip.</p>
 <h2 id="resultado">Resultado</h2>
 <p>Los archivos quedan en la galería con su orden, su momento y su portada, y tu cliente los ve al abrir el enlace.</p>
-<p>En cuanto la galería contiene al menos un vídeo, la rejilla se divide en dos pestañas, <strong>«Fotos»</strong> y <strong>«Vídeos»</strong>. Si la galería solo tiene fotografías, esas pestañas no aparecen. Las fotografías se agrupan por momentos; los vídeos se presentan en una lista.</p>
+<p>Fotografías y vídeos comparten una sola rejilla, agrupada por momentos: primero <strong>«Sin momento»</strong>, con lo que aún no has repartido, y después cada momento en el orden de la fila de chips.</p>
+<p>Cuando la galería tiene fotografías y vídeos, encima de los chips aparece el filtro <strong>«Todo»</strong>, <strong>«Fotos»</strong> y <strong>«Vídeos»</strong>. Solo acota lo que ves, sin cambiar el orden ni los momentos, y Positiva recuerda el que elegiste en cada galería. Al cambiar de filtro se deselecciona lo que tuvieras seleccionado. Si la galería solo tiene fotografías, o solo vídeos, el filtro no aparece.</p>
 <h2 id="buscar-una-fotografia-dentro-de-la-galeria">Buscar una fotografía dentro de la galería</h2>
 <p>Sobre la rejilla, debajo de los chips de momento, hay un campo de búsqueda: <strong>«Buscar por nombre de archivo o título»</strong>, o solo <strong>«Buscar por título»</strong> si ninguna pieza de esa galería conserva su nombre de archivo.</p>
-<p>Filtra según escribes, sin botón de buscar. No distingue mayúsculas ni acentos, y exige que <strong>todos</strong> los términos aparezcan, repartidos como sea entre el nombre y el título: «boda maria» encuentra una fotografía titulada «Boda María». Mientras hay texto escrito, al lado se lee cuántas piezas quedan a la vista —<strong>«12 de 240 fotos»</strong>— y la acción <strong>«Limpiar»</strong>.</p>
+<p>Filtra según escribes, sin botón de buscar. No distingue mayúsculas ni acentos, y exige que <strong>todos</strong> los términos aparezcan, repartidos como sea entre el nombre y el título: «boda maria» encuentra una fotografía titulada «Boda María». Mientras hay texto escrito, al lado se lee cuántas piezas quedan a la vista —<strong>«12 de 240 fotos»</strong>, o <strong>«12 de 240 archivos»</strong> si en <strong>«Todo»</strong> hay fotografías y vídeos— y la acción <strong>«Limpiar»</strong>.</p>
 <p>Con la búsqueda puesta vuelven a verse las cabeceras de momento aunque tengas un chip seleccionado, para que el resultado te diga también en qué momento está cada pieza.</p>
 <p>Si no encuentra nada, la rejilla muestra <strong>«Sin resultados»</strong>, la frase <strong>«Ninguna foto se llama así.»</strong> y la acción <strong>«Limpiar la búsqueda»</strong>.</p>
 <aside class="nota nota-aviso"><b>Filtrar no deselecciona</b><p>Lo que seleccionaste sigue seleccionado aunque la búsqueda deje de mostrarlo. Puedes buscar, marcar, buscar otra cosa y seguir marcando, y todas las acciones operan sobre la selección real, no sobre lo visible.</p>
@@ -278,6 +282,7 @@ footer{padding:var(--pv-s8) 0 var(--pv-s6);border-top:1px solid var(--pv-linea);
         <a href="/revision-video/">Revisión de vídeo</a>
         <a href="/revision-foto/">Revisión de fotografías</a>
         <a href="/portfolio/">Portfolio público</a>
+        <a href="/reels/">Reels para Instagram</a>
         <a href="/precios/">Precios</a>
         <a href="/#faq">Preguntas frecuentes</a>
       </div>

@@ -24,7 +24,7 @@ CATS = [
  ('primeros-pasos', 'Primeros pasos', None, ['que-es-positiva', 'crear-tu-primera-galeria', 'entrega-o-revision', 'el-panel-por-dentro']),
  ('galerias', 'Galerías', None, ['crear-una-galeria', 'crear-galeria-desde-archivos', 'los-pasos-de-una-galeria', 'activa-o-publica', 'caducidad-de-galeria', 'momentos', 'orden-de-las-fotos', 'convertir-entrega-revision', 'borrar-una-galeria']),
  ('subida', 'Subir fotos y vídeos', None, ['subir-fotos-y-videos', 'formatos-admitidos', 'reemplazar-un-archivo', 'versiones-antiguas', 'subida-interrumpida']),
- ('compartir', 'Compartir y descargas', None, ['enlace-de-cliente', 'contrasena-del-enlace', 'permisos-de-descarga', 'enviar-la-galeria', 'zip-descarga-completa', 'revocar-un-enlace']),
+ ('compartir', 'Compartir y descargas', None, ['enlace-de-cliente', 'contrasena-del-enlace', 'permisos-de-descarga', 'enviar-la-galeria', 'zip-descarga-completa', 'revocar-un-enlace', 'crear-un-reel']),
  ('archivos', 'Archivos y solicitudes', 'Tus carpetas de trabajo, enlaces para compartirlas y solicitudes para que te suban material.',
   ['archivos-y-carpetas', 'compartir-un-archivo-suelto', 'que-ve-quien-recibe-tu-enlace', 'seleccionar-varios-archivos', 'borrar-y-archivar-archivos', 'pedir-archivos', 'subir-a-una-solicitud', 'archivos-recibidos']),
  ('revision', 'Revisión y comentarios', None, ['como-funciona-la-revision', 'comentarios-en-el-panel', 'quien-ve-los-comentarios', 'rondas-de-revision', 'versiones-de-un-video', 'comparar-versiones', 'marcar-favoritas', 'favoritas-del-cliente', 'importar-favoritas-en-lightroom', 'etiquetar-favoritas-en-finder', 'exportar-marcadores-video']),

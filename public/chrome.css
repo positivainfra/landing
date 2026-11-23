@@ -72,7 +72,8 @@ nav.top .burger[aria-expanded="true"] span::after{transform:translateY(-5px) rot
 .menu-m .cta{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
 .menu-m .cta a{font-family:var(--n-sans);font-size:15px}
 body.menu-abierto{overflow:hidden}
-@media(max-width:1000px){nav.top .links{display:none}nav.top .burger{display:grid}}
+nav.top .links>a,nav.top .dd-b{white-space:nowrap}
+@media(max-width:1200px){nav.top .links{display:none}nav.top .burger{display:grid}}
 @media(max-width:600px){nav.top .acc .btn.ghost{display:none}}
 
 /* ── CTA flotante «Prueba Positiva gratis» ────────────────────────────────

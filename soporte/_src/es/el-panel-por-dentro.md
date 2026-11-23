@@ -4,8 +4,8 @@ descripcion: Qué contiene cada sección del menú del panel, qué pasos aparece
 categoria: primeros-pasos
 audiencia: fotografo
 orden: 40
-actualizado: 31 de agosto de 2026
-relacionados: [los-pasos-de-una-galeria, crear-una-galeria, almacenamiento]
+actualizado: 23 de noviembre de 2026
+relacionados: [los-pasos-de-una-galeria, crear-una-galeria, almacenamiento, crear-un-reel]
 ---
 
 El panel, en `app.positiva.studio`, es la parte de Positiva en la que trabajas: creas galerías, subes el material, eliges el diseño y generas los enlaces. Esta página recoge qué guarda cada sección del menú y qué pasos aparecen al abrir una galería, para que puedas localizar cualquier ajuste sin recorrer el panel entero.
@@ -19,17 +19,18 @@ El menú superior tiene cinco entradas, siempre en el mismo orden.
 | **Galerías** | El listado de tus trabajos, con la barra de almacenamiento en la parte superior. Es la sección en la que pasarás la mayor parte del tiempo. |
 | **Archivos** | Los archivos sueltos que compartes fuera de cualquier galería. No tienen momentos ni selección de favoritas: no son una entrega, son un archivo con su enlace. |
 | **Portfolio** | Tu web pública: el diseño, la página de inicio, qué galerías aparecen en ella, el «sobre mí» y el contacto. |
-| **Cuenta** | Tu plan, tu almacenamiento, tus datos de facturación y tus facturas. |
+| **Reels** | Los vídeos verticales que has hecho con fotos de tus galerías, y el botón para crear uno nuevo. Consulta [Cómo crear un reel con las fotos de una galería](/soporte/es/crear-un-reel/). |
 | **Branding** | Tu logotipo, el nombre del estudio, los colores y la tipografía, tu dominio propio y las marcas que tengas guardadas. Es lo que hace que la galería se identifique con tu estudio. |
 
 Para el detalle de cada una, consulta [Cómo compartir un archivo suelto](/soporte/es/compartir-un-archivo-suelto/), [Qué incluye cada plan](/soporte/es/planes-y-precios/), [Cómo se calcula tu almacenamiento](/soporte/es/almacenamiento/) y [Cómo configurar tu logotipo y tu marca](/soporte/es/logo-y-marca/).
 
-## Los dos elementos de la derecha
+## El menú de cuenta, a la derecha
 
-A la derecha del todo hay dos elementos que no son secciones del menú.
+A la derecha del todo está el menú de cuenta, que no es una sección del menú superior.
 
 | Elemento | Qué hace |
 |---|---|
+| **Cuenta** | Tu plan, tu almacenamiento, tus datos de facturación y tus facturas. |
 | **«Tu perfil público»** | Abre tu web pública tal y como la ve cualquier visitante. Es la misma página que configuras en **Portfolio** y se sirve desde `tuestudio.positiva.studio`. |
 | **«Salir»** | Cierra tu sesión en el panel. |
 

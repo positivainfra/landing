@@ -69,7 +69,7 @@ body="""
 <li>Un enlace por tipo de acceso, cada uno con su contraseña y su calidad de descarga.</li>
 <li>Panel, galerías y soporte en español; precios en euros; datos alojados en la Unión Europea.</li>
 <li>Plan gratuito de 15&nbsp;GB y 2 galerías activas, sin tarjeta y sin comisiones.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -231,7 +231,7 @@ body="""
 <li>Revisión de foto en todos los planes y de vídeo con comentarios por fotograma en Autor y Estudio, con exportación a Lightroom, DaVinci Resolve (EDL) y Final Cut Pro (FCPXML).</li>
 <li>Panel, galerías y soporte en español; precios en euros; datos alojados en la Unión Europea.</li>
 <li>Plan gratuito de 15&nbsp;GB y 2 galerías activas, sin tarjeta.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -389,7 +389,7 @@ body="""
 <li>Favoritas y comentarios, con exportación a Lightroom, DaVinci Resolve y Final Cut Pro.</li>
 <li>Analítica (planes Autor y Estudio): sabes si la han abierto y qué se han descargado, sin preguntar.</li>
 <li>Plan gratuito de 15&nbsp;GB y 2 galerías activas, en español y con los datos en la Unión Europea.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -489,7 +489,7 @@ faq=[
 ('¿Alguna deja que el cliente comente lo que le mando?',
  'Positiva: favoritas y comentarios foto a foto, y, en los planes Autor y Estudio, comentarios sobre el fotograma exacto en vídeo, que se exportan a Lightroom, DaVinci Resolve y Final Cut Pro. Google Drive permite comentar archivos, sin timecode. El resto son servicios de transferencia y no lo contemplan.'),
 ('¿Alguna sirve para que un cliente o proveedor me envíe archivos?',
- 'Sí, varias. Dropbox tiene solicitudes de archivos en todos sus planes, y quien sube no necesita cuenta. WeTransfer las tiene desde el plan gratis, pero pide un email verificado y en Free lo recibido caduca a los tres días. Positiva las incluye en el plan Estudio: sin cuenta para quien sube, hasta 150 GB por archivo, y lo recibido se queda en tus carpetas. En Google Drive hace falta una carpeta compartida o un formulario de Forms, y ambos piden cuenta de Google.'),
+ 'Sí, varias. Dropbox tiene solicitudes de archivos en todos sus planes, y quien sube no necesita cuenta. WeTransfer las tiene desde el plan gratis, pero pide un email verificado y en Free lo recibido caduca a los tres días. Positiva las incluye en el plan Estudio: sin cuenta para quien sube, hasta 900 GB por archivo, y lo recibido se queda en tus carpetas. En Google Drive hace falta una carpeta compartida o un formulario de Forms, y ambos piden cuenta de Google.'),
 ('¿Puedo saber si mi cliente ha descargado los archivos?',
  'Smash avisa cuando el destinatario no ha descargado antes de que expire el envío, y WeTransfer notifica las descargas. Positiva, en los planes Autor y Estudio, va más allá: cada galería registra visitas, visitantes únicos, descargas y reproducciones.'),
 ('¿Merece la pena pagar WeTransfer si solo entrego a clientes?',
@@ -550,7 +550,7 @@ body="""
 <li>No se paga por asiento: los revisores entran por enlace, sean uno o quince.</li>
 <li>Entrega final y <a href="/portfolio/">portfolio público</a> en la misma herramienta.</li>
 <li>Panel, galerías y soporte en español; datos en la Unión Europea; plan gratuito de 15&nbsp;GB.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -694,7 +694,7 @@ body="""
 <li>Un enlace por tipo de acceso, cada uno con su contraseña y su calidad de descarga; en los planes de pago, los enlaces no caducan.</li>
 <li><a href="/portfolio/">Portfolio público</a> alimentado por las entregas que ya tienes.</li>
 <li>Empresa española, soporte en castellano, datos alojados en la Unión Europea y plan gratuito de 15&nbsp;GB.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -853,7 +853,7 @@ body="""
 <li>Fotografía y vídeo en la misma galería y el mismo enlace.</li>
 <li>Enlaces que no caducan, con contraseña y calidad de descarga por enlace.</li>
 <li>En español, con los datos en la Unión Europea y plan gratuito de 15&nbsp;GB.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>
@@ -997,7 +997,7 @@ body="""
 <li>Sin coste por revisor: entra quien tenga el enlace.</li>
 <li>Fotografía y vídeo en la misma galería, con favoritas y comentarios <a href="/revision-foto/">foto a foto</a>.</li>
 <li>Entrega final con enlaces que no caducan y <a href="/portfolio/">portfolio público</a>; en español y con los datos en la UE.</li>
-<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 150&nbsp;GB por archivo).</li>
+<li>En el plan Estudio, <strong>Archivos</strong>: carpetas para guardar tu material en cualquier formato, envíos con enlace y solicitudes para que clientes, compañeros o proveedores te suban archivos sin crear cuenta (hasta 900&nbsp;GB por archivo).</li>
 </ul>
 <p><strong>Limitaciones:</strong></p>
 <ul>

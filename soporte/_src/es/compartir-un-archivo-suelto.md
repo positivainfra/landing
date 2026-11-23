@@ -4,8 +4,8 @@ descripcion: La sección Archivos genera un enlace de descarga con tu marca para
 categoria: compartir
 audiencia: fotografo
 orden: 70
-actualizado: 24 de agosto de 2026
-relacionados: [enlace-de-cliente, almacenamiento, el-panel-por-dentro]
+actualizado: 23 de noviembre de 2026
+relacionados: [enlace-de-cliente, almacenamiento, el-panel-por-dentro, crear-un-reel]
 ---
 
 Al terminar tendrás un enlace de descarga con tu marca para un archivo que no forma parte de ninguna galería: un presupuesto, un contrato, un montaje de referencia o un PDF que necesitas hacer llegar a alguien.
@@ -69,4 +69,5 @@ Como son archivos que se envían una vez y rara vez se vuelven a consultar, esta
 
 ## Problemas frecuentes
 
+- **En Archivos hay vídeos `reel-….mp4` que no has subido.** Son los reels que has guardado: cada uno se guarda como un archivo con su enlace. Si lo borras desde Archivos, el reel desaparece también de **Reels**. Consulta [Cómo crear un reel con las fotos de una galería](/soporte/es/crear-un-reel/).
 - **Circula un enlace `/f/…` que no recuerdas haber creado.** Tus clientes también generan enlaces de este tipo desde el visor de una galería, cuando comparten una fotografía suelta con otra persona. Esos enlaces no aparecen en tu lista de **Archivos**, porque no los has creado tú: no los busques ahí.

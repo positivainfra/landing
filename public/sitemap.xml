@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/precios/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/novedades/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -163,8 +163,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://positiva.studio/soporte/es/crear-un-reel/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://positiva.studio/soporte/es/compartir-un-archivo-suelto/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +218,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/el-panel-por-dentro/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -332,7 +338,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/planes-y-precios/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -723,6 +729,18 @@
   <url>
     <loc>https://positiva.studio/en/dropbox-replay-alternative/</loc>
     <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://positiva.studio/reels/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://positiva.studio/en/instagram-reels/</loc>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

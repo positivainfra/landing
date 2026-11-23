@@ -27,7 +27,7 @@ import html as _html
 
 NE = 'No lo hemos encontrado en su documentación'
 POS_GUARDAR = 'Carpetas con cualquier formato y envíos con enlace (plan Estudio)'
-POS_PEDIR = 'Sí, en el plan Estudio: quien sube no necesita cuenta; hasta 150 GB por archivo'
+POS_PEDIR = 'Sí, en el plan Estudio: quien sube no necesita cuenta; hasta 900 GB por archivo'
 PRECIO_POS = 'Autor, 250 GB: 7,42 €/mes con pago anual (89 €/año + IVA)'
 # Funciones de Positiva que dependen del plan (plans.ts): se dice en la celda.
 POS_REV = 'Favoritas y comentarios en foto; por fotograma en vídeo (planes Autor y Estudio)'
@@ -80,11 +80,11 @@ TABLAS = {
   cols=[('Positiva', True), ('WeTransfer', False), ('Dropbox Transfer', False), ('Google Drive', False)],
   filas=[
     ('Pensado para', ['Entregar y revisar con el cliente; también enviar y pedir archivos', 'Enviar archivos', 'Enviar desde tu Dropbox', 'Guardar y compartir carpetas'], set()),
-    ('Tamaño', ['Galería: hasta tu cuota · Archivos: hasta 150 GB por archivo (Estudio)', '3 GB/30 días (Free); 300 GB/30 días (Starter); hasta 1 TB por envío (Ultimate)', '50 GB (Plus) a 250 GB (Business Plus)', 'Hasta tu cuota'], set()),
+    ('Tamaño', ['Galería: hasta tu cuota · Archivos: hasta 900 GB por archivo (Estudio)', '3 GB/30 días (Free); 300 GB/30 días (Starter); hasta 1 TB por envío (Ultimate)', '50 GB (Plus) a 250 GB (Business Plus)', 'Hasta tu cuota'], set()),
     ('Caducidad del enlace', ['No caduca', WT_CADUCA, '7 días (Plus); fecha a tu elección en planes de equipo', 'No caduca'], {0, 3}),
     ('Tu marca', [POS_MARCA, 'Página y fondos propios en Ultimate', 'Logo y fondo en planes de equipo', 'No'], {0}),
     ('Revisión', [POS_REV, 'No', 'Comentarios en archivos; al fotograma, con Replay (aparte)', 'Comentarios sobre archivos, con cuenta de Google'], {0}),
-    ('Pedir archivos a terceros', [POS_PEDIR, WT_PEDIR, 'Sí, en todos los planes, sin cuenta; de 2 GB (Basic/Plus) a 250 GB por archivo', 'Solo con Forms o carpeta compartida: pide cuenta de Google'], {2}),
+    ('Pedir archivos a terceros', [POS_PEDIR, WT_PEDIR, 'Sí, en todos los planes, sin cuenta; de 2 GB (Basic/Plus) a 250 GB por archivo', 'Solo con Forms o carpeta compartida: pide cuenta de Google'], set()),
     ('Plan gratis', [POS_GRATIS, '10 envíos o 3 GB cada 30 días; solo uso no comercial', '2 GB', '15 GB compartidos con Gmail y Fotos'], set()),
     ('Precio', [PRECIO_POS, WT_PRECIO, 'Incluido en Dropbox: Plus, 9,99 $/mes con facturación anual (119,88 $/año)', '15 GB gratis; Workspace desde 7 $/usuario/mes (84 $/usuario/año)'], set()),
   ],
@@ -170,7 +170,7 @@ TABLAS = {
     ('Espacio para fotos y vídeos', ['250 GB compartidos', '1 TB compartido', '100 GB', '300 GB'], {1}),
     ('Revisión con comentarios (en vídeo, al fotograma)', ['Sí, exportables a DaVinci y Final Cut', 'Sí', 'Comentario en las fotos seleccionadas; en vídeo, no lo hemos encontrado', 'Igual'], {0, 1}),
     ('Selección de favoritas del cliente', ['Sí, con nombre y exportación a Lightroom, Finder, .txt y .csv', 'Sí', 'Sí', 'Sí'], set()),
-    ('Diseños de entrega para vídeo', ['Estreno, Cartel, Vitrina, Montaje y Videoteca', 'Sí', 'Vídeo enlazado desde YouTube o Vimeo', 'Igual'], {0, 1}),
+    ('Diseños de entrega para vídeo', ['Integrados con las fotos, pantalla completa, Montaje y Videoteca', 'Sí', 'Vídeo enlazado desde YouTube o Vimeo', 'Igual'], {0, 1}),
     ('Tu marca en la galería', ['Logo, colores y tipografía', 'Lo mismo + multimarca', 'Logo propio, sin la marca Arcadina', 'Igual'], {1}),
     ('Dominio propio', ['No', 'Sí', 'Sí, conectas tu dominio', 'Sí, conectas tu dominio'], {1, 2, 3}),
     ('Tus archivos y solicitudes a terceros', ['Compartir un archivo suelto con enlace', 'Carpetas, envíos y solicitudes; quien sube no necesita cuenta', NE, NE], {1}),
@@ -191,7 +191,7 @@ TABLAS = {
     ('Comentarios sobre cada archivo', ['Sí; en vídeo, con código de tiempo solo en algunos planes (en Plus y Standard, en el segundo 0)', 'Sí: en foto, y por fotograma en vídeo (planes Autor y Estudio)'], {1}),
     ('Vídeo reproducible en la galería', ['Vista previa del archivo', 'Sí, en la galería, junto a las fotos'], {1}),
     ('Guardar tus archivos de trabajo', ['Cualquier archivo, sincronizado con tu ordenador', 'Carpetas y envíos con enlace (plan Estudio), sin sincronización'], {0}),
-    ('Pedir archivos a terceros', ['Sí, en todos los planes, sin cuenta; de 2 GB a 250 GB por archivo', 'Sí, en el plan Estudio, sin cuenta; hasta 150 GB por archivo'], {0}),
+    ('Pedir archivos a terceros', ['Sí, en todos los planes, sin cuenta; de 2 GB a 250 GB por archivo', 'Sí, en el plan Estudio, sin cuenta; hasta 900 GB por archivo'], set()),
     ('Portfolio / web pública', ['No', 'Sí (con vídeos, en Autor y Estudio)'], {1}),
     ('Precio de referencia', ['Plus · 2 TB · 9,99 $/mes con facturación anual (119,88 $/año)', 'Autor · 250 GB · 7,42 €/mes con pago anual (89 €/año + IVA) o 8,95 €/mes con pago mensual'], set()),
   ]),
@@ -207,7 +207,7 @@ TABLAS = {
     ('Comentarios sobre cada archivo', ['Sí, con cuenta de Google', 'Sí, sin cuenta; en vídeo, por fotograma (planes Autor y Estudio)'], {1}),
     ('Vídeo reproducible en la galería', ['Vista previa del archivo', 'Sí, en la galería, junto a las fotos'], {1}),
     ('Guardar tus archivos de trabajo', ['Cualquier archivo, sincronizado con tu ordenador', 'Carpetas y envíos con enlace (plan Estudio), sin sincronización'], {0}),
-    ('Pedir archivos a terceros', ['Solo con Forms o carpeta compartida: pide cuenta de Google', 'Sí, en el plan Estudio, sin cuenta; hasta 150 GB por archivo'], {1}),
+    ('Pedir archivos a terceros', ['Solo con Forms o carpeta compartida: pide cuenta de Google', 'Sí, en el plan Estudio, sin cuenta; hasta 900 GB por archivo'], {1}),
     ('Portfolio / web pública', ['No', 'Sí (con vídeos, en Autor y Estudio)'], {1}),
     ('Precio de referencia', ['15 GB gratis; Workspace Business Starter, 30 GB: 7 $/usuario/mes (84 $/usuario/año)', 'Autor · 250 GB · 7,42 €/mes con pago anual (89 €/año + IVA) o 8,95 €/mes con pago mensual'], set()),
   ]),
