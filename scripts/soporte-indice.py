@@ -29,7 +29,7 @@ CATS = [
   ['archivos-y-carpetas', 'compartir-un-archivo-suelto', 'que-ve-quien-recibe-tu-enlace', 'seleccionar-varios-archivos', 'borrar-y-archivar-archivos', 'pedir-archivos', 'subir-a-una-solicitud', 'archivos-recibidos']),
  ('revision', 'Revisión y comentarios', None, ['como-funciona-la-revision', 'comentarios-en-el-panel', 'quien-ve-los-comentarios', 'rondas-de-revision', 'versiones-de-un-video', 'comparar-versiones', 'marcar-favoritas', 'favoritas-del-cliente', 'importar-favoritas-en-lightroom', 'etiquetar-favoritas-en-finder', 'exportar-marcadores-video']),
  ('revisor', 'Si vas a revisar', None, ['revisor-entrar-en-la-galeria', 'revisor-idioma-de-la-galeria', 'revisor-marcar-y-comentar-fotos', 'revisor-comentar-video', 'revisor-atajos-de-teclado', 'revisor-terminar-ronda', 'revisor-no-me-llega-el-email']),
- ('diseno', 'Diseño y marca', None, ['disenos-de-galeria', 'disenos-de-video', 'el-pase', 'tema-y-tipografia', 'logo-y-marca', 'dominio-propio', 'perfil-publico', 'portfolio']),
+ ('diseno', 'Diseño y marca', None, ['disenos-de-galeria', 'disenos-de-video', 'el-pase', 'tema-y-tipografia', 'logo-y-marca', 'dominio-propio', 'perfil-publico', 'portfolio', 'paginas-del-portfolio']),
  ('cuenta', 'Cuenta y planes', None, ['planes-y-precios', 'almacenamiento', 'ampliar-almacenamiento', 'cambiar-de-plan', 'idioma-del-panel', 'analitica']),
  ('problemas', 'Resolución de problemas', None, ['enlace-no-valido', 'no-puedo-descargar', 'galeria-lenta', 'archivos-que-no-suben']),
 ]

@@ -1,3 +1,22 @@
+# Informe de impacto · lote c3e5c4c → efa469e (desplegado a 29/11/2026)
+
+Publicadas en `/novedades/` 2 entradas: Portfolio F3 (29/11) y arreglos de Archivos (24–25/11).
+No llevan entrada: reels remates (23/11, placa del logo y «Verlo en Archivos»), archivos versionado
+(nada visible) y el logo de la puerta (29/11, solo se notaba en redes que bloquean R2).
+
+## Corregido ya
+- Soporte: perfil-publico (páginas, interruptor «Web pública activa», Estilo, diseño en el editor de
+  Inicio), portfolio, logo-y-marca, activa-o-publica, el-panel-por-dentro, planes-y-precios (dos filas
+  nuevas). `soporte-indice.py` lista ya `paginas-del-portfolio` en «Diseño y marca».
+- Web: /portfolio/ y /en/portfolio-website/ (sección Páginas, FAQ, interruptor), tarjetas de planes
+  (Autor: ordenar y ocultar; Estudio: páginas propias) en ES y EN, FAQ de /freelance/ (ES y EN).
+
+## Pendiente (para después)
+- Tablas de comparativas: «Web pública» de Positiva no menciona las páginas propias.
+- Literales de Estilo en perfil-publico se han reducido a lo comprobado en el código; revisar en pantalla.
+
+---
+
 # Informe de impacto · lote 783e41b → c3e5c4c (desplegado a 23/11/2026)
 
 Publicadas en `/novedades/` **20 entradas nuevas** (8 de octubre y 12 de noviembre, contando la de
