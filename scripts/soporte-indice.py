@@ -21,13 +21,13 @@ ES = os.path.join(ROOT, 'public', 'soporte', 'es')
 
 # (id, nombre, resumen para el índice, [slugs en orden])
 CATS = [
- ('primeros-pasos', 'Primeros pasos', None, ['que-es-positiva', 'crear-tu-primera-galeria', 'entrega-o-revision', 'el-panel-por-dentro']),
+ ('primeros-pasos', 'Primeros pasos', None, ['que-es-positiva', 'crear-tu-primera-galeria', 'entrega-o-revision', 'el-panel-por-dentro', 'centro-de-avisos']),
  ('galerias', 'Galerías', None, ['crear-una-galeria', 'crear-galeria-desde-archivos', 'los-pasos-de-una-galeria', 'activa-o-publica', 'caducidad-de-galeria', 'momentos', 'orden-de-las-fotos', 'convertir-entrega-revision', 'borrar-una-galeria']),
  ('subida', 'Subir fotos y vídeos', None, ['subir-fotos-y-videos', 'formatos-admitidos', 'reemplazar-un-archivo', 'versiones-antiguas', 'subida-interrumpida']),
  ('compartir', 'Compartir y descargas', None, ['enlace-de-cliente', 'contrasena-del-enlace', 'permisos-de-descarga', 'enviar-la-galeria', 'zip-descarga-completa', 'revocar-un-enlace', 'crear-un-reel']),
  ('archivos', 'Archivos y solicitudes', 'Tus carpetas de trabajo, enlaces para compartirlas y solicitudes para que te suban material.',
-  ['archivos-y-carpetas', 'compartir-un-archivo-suelto', 'que-ve-quien-recibe-tu-enlace', 'seleccionar-varios-archivos', 'borrar-y-archivar-archivos', 'pedir-archivos', 'subir-a-una-solicitud', 'archivos-recibidos']),
- ('revision', 'Revisión y comentarios', None, ['como-funciona-la-revision', 'comentarios-en-el-panel', 'quien-ve-los-comentarios', 'rondas-de-revision', 'versiones-de-un-video', 'comparar-versiones', 'marcar-favoritas', 'favoritas-del-cliente', 'importar-favoritas-en-lightroom', 'etiquetar-favoritas-en-finder', 'exportar-marcadores-video']),
+  ['archivos-y-carpetas', 'compartir-un-archivo-suelto', 'que-ve-quien-recibe-tu-enlace', 'fondo-de-envios', 'seleccionar-varios-archivos', 'borrar-y-archivar-archivos', 'pedir-archivos', 'subir-a-una-solicitud', 'archivos-recibidos']),
+ ('revision', 'Revisión y comentarios', None, ['como-funciona-la-revision', 'comentarios-en-el-panel', 'lista-de-cambios', 'quien-ve-los-comentarios', 'rondas-de-revision', 'versiones-de-un-video', 'comparar-versiones', 'marcar-favoritas', 'favoritas-del-cliente', 'importar-favoritas-en-lightroom', 'etiquetar-favoritas-en-finder', 'exportar-marcadores-video']),
  ('revisor', 'Si vas a revisar', None, ['revisor-entrar-en-la-galeria', 'revisor-idioma-de-la-galeria', 'revisor-marcar-y-comentar-fotos', 'revisor-comentar-video', 'revisor-atajos-de-teclado', 'revisor-terminar-ronda', 'revisor-no-me-llega-el-email']),
  ('diseno', 'Diseño y marca', None, ['disenos-de-galeria', 'disenos-de-video', 'el-pase', 'tema-y-tipografia', 'logo-y-marca', 'dominio-propio', 'perfil-publico', 'portfolio', 'paginas-del-portfolio']),
  ('cuenta', 'Cuenta y planes', None, ['planes-y-precios', 'almacenamiento', 'ampliar-almacenamiento', 'cambiar-de-plan', 'idioma-del-panel', 'analitica']),
@@ -36,7 +36,7 @@ CATS = [
 # Audiencia de los artículos que aún no están en buscador.json
 AUDIENCIA_NUEVOS = {
  'archivos-y-carpetas': 'fotografo', 'borrar-y-archivar-archivos': 'fotografo', 'seleccionar-varios-archivos': 'fotografo',
- 'que-ve-quien-recibe-tu-enlace': 'ambos', 'pedir-archivos': 'fotografo', 'subir-a-una-solicitud': 'ambos',
+ 'que-ve-quien-recibe-tu-enlace': 'ambos', 'fondo-de-envios': 'fotografo', 'pedir-archivos': 'fotografo', 'subir-a-una-solicitud': 'ambos',
  'archivos-recibidos': 'fotografo', 'crear-galeria-desde-archivos': 'fotografo', 'versiones-de-un-video': 'ambos',
  'comparar-versiones': 'ambos', 'revisor-idioma-de-la-galeria': 'revisor', 'idioma-del-panel': 'fotografo',
 }
