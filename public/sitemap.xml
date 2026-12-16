@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://positiva.studio/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://positiva.studio/precios/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/positiva-vs-wetransfer/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/novedades/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/compartir-un-archivo-suelto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -350,7 +350,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/planes-y-precios/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -482,7 +482,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/notas/alternativas-a-wetransfer/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -536,25 +536,25 @@
   </url>
   <url>
     <loc>https://positiva.studio/archivos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/archivos-recibidos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/archivos-y-carpetas/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/borrar-y-archivar-archivos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -578,13 +578,13 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/pedir-archivos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/que-ve-quien-recibe-tu-enlace/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -602,13 +602,13 @@
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/seleccionar-varios-archivos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://positiva.studio/soporte/es/subir-a-una-solicitud/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -620,7 +620,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/en/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -632,7 +632,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/en/file-sharing/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -668,7 +668,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/en/pricing/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -722,7 +722,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/en/positiva-vs-wetransfer/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -740,7 +740,7 @@
   </url>
   <url>
     <loc>https://positiva.studio/en/wetransfer-alternative/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
