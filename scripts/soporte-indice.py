@@ -21,7 +21,7 @@ ES = os.path.join(ROOT, 'public', 'soporte', 'es')
 
 # (id, nombre, resumen para el índice, [slugs en orden])
 CATS = [
- ('primeros-pasos', 'Primeros pasos', None, ['que-es-positiva', 'crear-tu-primera-galeria', 'entrega-o-revision', 'el-panel-por-dentro', 'centro-de-avisos']),
+ ('primeros-pasos', 'Primeros pasos', None, ['que-es-positiva', 'crear-tu-primera-galeria', 'entrega-o-revision', 'el-panel-por-dentro', 'centro-de-avisos', 'recibir-avisos']),
  ('galerias', 'Galerías', None, ['crear-una-galeria', 'crear-galeria-desde-archivos', 'los-pasos-de-una-galeria', 'activa-o-publica', 'caducidad-de-galeria', 'momentos', 'orden-de-las-fotos', 'convertir-entrega-revision', 'borrar-una-galeria']),
  ('subida', 'Subir fotos y vídeos', None, ['subir-fotos-y-videos', 'formatos-admitidos', 'reemplazar-un-archivo', 'versiones-antiguas', 'subida-interrumpida']),
  ('compartir', 'Compartir y descargas', None, ['enlace-de-cliente', 'contrasena-del-enlace', 'permisos-de-descarga', 'enviar-la-galeria', 'zip-descarga-completa', 'revocar-un-enlace', 'crear-un-reel', 'crear-un-carrusel']),
