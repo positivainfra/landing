@@ -506,7 +506,7 @@ h1='Alternativas a Frame.io para vídeo y fotografía (2026)',
 desc='Guía de alternativas a Frame.io: revisión de vídeo con comentarios por fotograma, entrega al cliente, precio por usuario y idioma. Datos verificados.',
 lede='Frame.io es el estándar de la revisión de vídeo en postproducción. Si buscas otra cosa suele ser por el precio por asiento, porque tu cliente no es un equipo de post, o porque además de revisar necesitas entregar. Esta guía compara las opciones según tu caso.',
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
-list_names=['Positiva', 'Vimeo', 'Dropbox Replay', 'Frame.io'],
+list_names=['Positiva', 'Vimeo', 'Dropbox Replay', 'Flask', 'Frame.io'],
 body="""
 <p>Frame.io hace muy bien un trabajo concreto: que un equipo de postproducción comente un corte sobre el fotograma exacto y esos comentarios lleguen al montador. Comentarios de fotograma único, de rango y anotaciones dibujadas encima; panel de comentarios dentro de Premiere Pro; Camera to Cloud desde el rodaje. Su plan Pro cuesta 15&nbsp;$ por miembro y mes con facturación mensual (180&nbsp;$ por miembro al año) más impuestos, con 2&nbsp;TB y hasta 5 miembros.</p>
 <p>Se busca una alternativa, casi siempre, por una de estas razones: el precio por asiento se multiplica cuando cada cliente necesita entrar, la herramienta está pensada para equipos de post y no para presentar un trabajo a un cliente final, o hace falta cubrir también la fotografía y la entrega, no solo la revisión.</p>
@@ -520,6 +520,7 @@ body="""
 <tr><td>Pedir material a clientes o proveedores sin que creen cuenta</td><td>Dropbox Replay</td><td>Usa las solicitudes de Dropbox, incluidas en todos sus planes; Positiva las tiene solo en el plan Estudio</td></tr>
 <tr><td>Alojar vídeo público y hacer marketing con él</td><td>Vimeo</td><td>Reproductor incrustable, showcases y directos</td></tr>
 <tr><td>Revisar vídeo y audio donde ya guardas los archivos</td><td>Dropbox Replay</td><td>Complemento sobre el Dropbox que ya pagas, con audio incluido</td></tr>
+<tr><td>Dar feedback grabando voz, pantalla o cámara sobre el vídeo</td><td><a href="https://flask.do" rel="noopener" target="_blank">Flask</a></td><td>Hablas y dibujas sobre el vídeo; los revisores son gratis e ilimitados</td></tr>
 <tr><td>Postproducción en equipo, con Camera to Cloud</td><td>Quedarte en Frame.io</td><td>Ninguna alternativa replica C2C ni su integración con Premiere</td></tr>
 <tr><td>Empezar sin pagar</td><td>Frame.io con Creative Cloud</td><td>Si ya tienes CC, tu plan gratuito sube a 100 GB</td></tr>
 </tbody>
@@ -601,6 +602,25 @@ body="""
 </ul>
 <p><strong>Precio:</strong> 10&nbsp;$/usuario/mes con facturación anual (120&nbsp;$/usuario/año) o 12&nbsp;$/usuario/mes con facturación mensual, <em>más</em> el plan de Dropbox correspondiente — desde 9,99&nbsp;$/mes con facturación anual (119,88&nbsp;$/año) en Plus.</p>
 
+<h2>Flask: mejor para dar feedback hablando y dibujando sobre el corte</h2>
+<p>Flask es una alternativa a Frame.io centrada en cómo se da el feedback: en lugar de escribir cada nota, el revisor puede grabar su voz, su pantalla o su cámara mientras el vídeo avanza, y dibujar encima del fotograma.</p>
+<p><strong>Mejor para:</strong> equipos de vídeo que prefieren explicar los cambios hablando y señalando sobre el corte.</p>
+<p><strong>Ventajas:</strong></p>
+<ul>
+<li>Feedback grabado con voz, pantalla o cámara sobre el vídeo, además de comentarios con código de tiempo y dibujo sobre el fotograma.</li>
+<li>Revisores gratis e ilimitados: ven el vídeo sin cuenta y comentan tras iniciar sesión con un clic.</li>
+<li>Varias versiones por vídeo, comparables lado a lado; el enlace compartido apunta siempre a la última.</li>
+<li>Servidor MCP para que agentes de IA suban cortes y lean el feedback.</li>
+</ul>
+<p><strong>Limitaciones:</strong></p>
+<ul>
+<li>Se paga por miembro del equipo.</li>
+<li>Sin panel en el editor ni exportación de marcadores: el montador lee las notas en el enlace de Flask.</li>
+<li>En Free y Pro los originales se borran a los 14 días y la reproducción es a 1080p; 4K y conservación más larga solo en Team.</li>
+<li>Es revisión de vídeo: no entrega galerías de fotografía, no lleva tu marca en una galería de cliente ni tiene portfolio.</li>
+</ul>
+<p><strong>Precio:</strong> Free, 0&nbsp;$ (5 vídeos en total). Pro, 15&nbsp;$/miembro/mes con facturación anual, o 30&nbsp;$/mes con facturación trimestral. Team, 35&nbsp;$/miembro/mes con facturación anual, con 4K y 250&nbsp;GB por miembro. Hasta 50&nbsp;GB por archivo en todos los planes.</p>
+
 <h2>Frame.io con Creative Cloud: mejor si ya pagas Adobe</h2>
 <p>Antes de cambiar de herramienta conviene mirar la que ya tienes: cualquier suscriptor de Creative Cloud que entre en Frame.io con su Adobe ID tiene incluidos, sin coste añadido, 100&nbsp;GB de almacenamiento, dos usuarios, cinco proyectos simultáneos y revisores ilimitados, según la página de Frame.io para Creative Cloud. Si el motivo para irte era el precio y trabajas con Adobe, puede que no haga falta irse.</p>
 <p><strong>Mejor para:</strong> montadores que ya pagan Creative Cloud y revisan con una persona.</p>
@@ -623,23 +643,23 @@ body="""
 <!-- @tabla frame-io -->
 
 <h2>Cómo decidir</h2>
-<p>Si tu flujo es de postproducción y grabas para la nube, Frame.io sigue siendo difícil de sustituir — y si ya pagas Creative Cloud, su plan gratuito mejorado quizá te baste. Si además de revisar publicas, Vimeo. Si tu archivo vive en Dropbox y revisas audio, Replay. Y si quien tiene que opinar es tu cliente, no tu montador, y después de aprobar hay que entregar el trabajo con tu marca, <a href="/">Positiva</a> está construida para ese recorrido: puedes <a href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="nota_cierre">probarla gratis</a> con 15&nbsp;GB.</p>
+<p>Si tu flujo es de postproducción y grabas para la nube, Frame.io sigue siendo difícil de sustituir — y si ya pagas Creative Cloud, su plan gratuito mejorado quizá te baste. Si además de revisar publicas, Vimeo. Si tu archivo vive en Dropbox y revisas audio, Replay. Si prefieres dar el feedback hablando y dibujando sobre el corte, Flask. Y si quien tiene que opinar es tu cliente, no tu montador, y después de aprobar hay que entregar el trabajo con tu marca, <a href="/">Positiva</a> está construida para ese recorrido: puedes <a href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="nota_cierre">probarla gratis</a> con 15&nbsp;GB.</p>
 """,
 faq=[
 ('¿Qué alternativa a Frame.io permite comentar sobre el fotograma exacto?',
- 'Positiva y Vimeo lo documentan: Positiva (planes Autor y Estudio) con comentarios anclados al fotograma que se exportan como marcadores a DaVinci Resolve y Final Cut Pro, y Vimeo con comentarios de código de tiempo en la línea de tiempo. En Dropbox Replay solo la declaran para los comentarios hechos desde DaVinci Resolve.'),
+ 'Positiva y Vimeo lo documentan: Positiva (planes Autor y Estudio) con comentarios anclados al fotograma que se exportan como marcadores a DaVinci Resolve y Final Cut Pro, y Vimeo con comentarios de código de tiempo en la línea de tiempo. En Dropbox Replay solo la declaran para los comentarios hechos desde DaVinci Resolve. Flask anuncia feedback al fotograma («Frame-Perfect Feedback»), con dibujo y notas de voz o vídeo grabadas sobre el corte.'),
 ('¿Cuál sale más barata si mi cliente tiene que entrar a revisar?',
- 'Depende del modelo de precio, no de la tarifa. Frame.io, Vimeo y Dropbox Replay cobran por miembro, asiento o usuario; en Positiva los revisores entran por enlace y no suman coste, así que el precio no cambia porque tu cliente sea una persona o un comité.'),
+ 'Depende del modelo de precio, no de la tarifa. Frame.io, Vimeo y Dropbox Replay cobran por miembro, asiento o usuario; Flask cobra por miembro del equipo, pero sus revisores son gratis; en Positiva los revisores entran por enlace y no suman coste, así que el precio no cambia porque tu cliente sea una persona o un comité.'),
 ('¿Alguna alternativa exporta los comentarios a mi editor?',
- 'Frame.io tiene panel de comentarios en Premiere Pro y exporta en CSV o texto; su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte. Dropbox Replay importa los comentarios como marcadores en Final Cut Pro y After Effects. Positiva los exporta como marcadores a DaVinci Resolve (EDL) y Final Cut Pro (FCPXML), en los planes Autor y Estudio. Vimeo permite descargarlos, pero no hemos encontrado integración con editores.'),
+ 'Frame.io tiene panel de comentarios en Premiere Pro y exporta en CSV o texto; su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte. Dropbox Replay importa los comentarios como marcadores en Final Cut Pro y After Effects. Positiva los exporta como marcadores a DaVinci Resolve (EDL) y Final Cut Pro (FCPXML), en los planes Autor y Estudio. Vimeo permite descargarlos, pero no hemos encontrado integración con editores. Flask no tiene panel ni exportación de marcadores: las notas se leen en su enlace.'),
 ('¿Hay alguna que sirva también para fotografía?',
- 'Frame.io admite fotografía con visor propio y enlaces de revisión, y Positiva entrega y revisa fotografía y vídeo en la misma galería. Vimeo y Dropbox Replay son de vídeo (y Replay, también de audio).'),
+ 'Frame.io admite fotografía con visor propio y enlaces de revisión, y Positiva entrega y revisa fotografía y vídeo en la misma galería. Vimeo, Dropbox Replay y Flask son de vídeo (y Replay, también de audio).'),
 ('¿Qué alternativas están en español?',
  'Frame.io ofrece interfaz en diez idiomas incluido el español en sus experiencias actuales, y Vimeo en siete, español incluido. Positiva es española: panel, galerías y soporte en castellano, y datos alojados en la Unión Europea.'),
 ('¿Puedo usar Frame.io gratis?',
  'Sí, con límites: el plan gratuito son 2 GB, hasta 2 miembros y 2 proyectos. Si pagas Creative Cloud, Frame.io anuncia 100 GB, dos usuarios, cinco proyectos simultáneos y revisores ilimitados sin coste añadido.'),
 ],
-extra_foot='<p><strong>Datos actualizados:</strong> precios, planes, funcionalidades y límites comprobados el 17 de octubre de 2026 en las páginas oficiales de precios y los centros de ayuda de cada herramienta. Los precios en dólares son los de la edición estadounidense de cada web.</p>',
+extra_foot='<p><strong>Datos actualizados:</strong> precios, planes, funcionalidades y límites comprobados el 17 de octubre de 2026 en las páginas oficiales de precios y los centros de ayuda de cada herramienta. Los precios en dólares son los de la edición estadounidense de cada web. Flask se comprobó el 22 de diciembre de 2026 en su <a href="https://flask.do/pricing" rel="noopener" target="_blank">página de precios</a> y sus <a href="https://flask.do/video-collaboration" rel="noopener" target="_blank">preguntas frecuentes</a>.</p>',
 ),
 
 # ══ 5 · ARCADINA ══════════════════════════════════════════════════
