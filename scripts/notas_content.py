@@ -506,7 +506,7 @@ h1='Alternativas a Frame.io para vídeo y fotografía (2026)',
 desc='Guía de alternativas a Frame.io: revisión de vídeo con comentarios por fotograma, entrega al cliente, precio por usuario y idioma. Datos verificados.',
 lede='Frame.io es el estándar de la revisión de vídeo en postproducción. Si buscas otra cosa suele ser por el precio por asiento, porque tu cliente no es un equipo de post, o porque además de revisar necesitas entregar. Esta guía compara las opciones según tu caso.',
 date_iso='2026-10-17', date_h='17 de octubre de 2026',
-list_names=['Positiva', 'Vimeo', 'Dropbox Replay', 'Flask', 'Frame.io'],
+list_names=['Positiva', 'Vimeo', 'Dropbox Replay', 'Flask', 'Krock.io', 'Filestage', 'Wipster', 'Exportlab', 'Picflow', 'Frame.io'],
 body="""
 <p>Frame.io hace muy bien un trabajo concreto: que un equipo de postproducción comente un corte sobre el fotograma exacto y esos comentarios lleguen al montador. Comentarios de fotograma único, de rango y anotaciones dibujadas encima; panel de comentarios dentro de Premiere Pro; Camera to Cloud desde el rodaje. Su plan Pro cuesta 15&nbsp;$ por miembro y mes con facturación mensual (180&nbsp;$ por miembro al año) más impuestos, con 2&nbsp;TB y hasta 5 miembros.</p>
 <p>Se busca una alternativa, casi siempre, por una de estas razones: el precio por asiento se multiplica cuando cada cliente necesita entrar, la herramienta está pensada para equipos de post y no para presentar un trabajo a un cliente final, o hace falta cubrir también la fotografía y la entrega, no solo la revisión.</p>
@@ -517,9 +517,12 @@ body="""
 <thead><tr><th>Si buscas…</th><th>Mejor opción</th><th>Por qué</th></tr></thead>
 <tbody>
 <tr><td>Revisar y entregar foto y vídeo al cliente final</td><td><a href="/">Positiva</a></td><td>Revisión por fotograma y entrega con tu marca, sin pagar por asiento</td></tr>
+<tr><td>Recibir el feedback del cliente dentro de DaVinci Resolve o Premiere, con plugin</td><td>Krock.io o Exportlab</td><td>Integraciones nativas con el editor; Positiva exporta archivos EDL o FCPXML</td></tr>
 <tr><td>Pedir material a clientes o proveedores sin que creen cuenta</td><td>Dropbox Replay</td><td>Usa las solicitudes de Dropbox, incluidas en todos sus planes; Positiva las tiene solo en el plan Estudio</td></tr>
 <tr><td>Alojar vídeo público y hacer marketing con él</td><td>Vimeo</td><td>Reproductor incrustable, showcases y directos</td></tr>
 <tr><td>Revisar vídeo y audio donde ya guardas los archivos</td><td>Dropbox Replay</td><td>Complemento sobre el Dropbox que ya pagas, con audio incluido</td></tr>
+<tr><td>Flujos formales de aprobación de documentos, artes finales y vídeo</td><td>Filestage</td><td>Grupos de revisores, automatizaciones e informes de revisión</td></tr>
+<tr><td>Revisores ilimitados con poco presupuesto</td><td>Wipster</td><td>Plan Light, 9,95&nbsp;$/mes con facturación anual, revisores ilimitados</td></tr>
 <tr><td>Dar feedback grabando voz, pantalla o cámara sobre el vídeo</td><td><a href="https://flask.do" rel="noopener" target="_blank">Flask</a></td><td>Hablas y dibujas sobre el vídeo; los revisores son gratis e ilimitados</td></tr>
 <tr><td>Postproducción en equipo, con Camera to Cloud</td><td>Quedarte en Frame.io</td><td>Ninguna alternativa replica C2C ni su integración con Premiere</td></tr>
 <tr><td>Empezar sin pagar</td><td>Frame.io con Creative Cloud</td><td>Si ya tienes CC, tu plan gratuito sube a 100 GB</td></tr>
@@ -621,6 +624,63 @@ body="""
 </ul>
 <p><strong>Precio:</strong> Free, 0&nbsp;$ (5 vídeos en total). Pro, 15&nbsp;$/miembro/mes con facturación anual, o 30&nbsp;$/mes con facturación trimestral. Team, 35&nbsp;$/miembro/mes con facturación anual, con 4K y 250&nbsp;GB por miembro. Hasta 50&nbsp;GB por archivo en todos los planes.</p>
 
+<h2>Krock.io: mejor para equipos pequeños que quieren integración con el editor</h2>
+<p>Krock.io es una alternativa a Frame.io para equipos de producción que quieren el feedback dentro del editor pagando menos por usuario.</p>
+<p><strong>Mejor para:</strong> equipos pequeños de producción que quieren integraciones con el editor a un precio por usuario más bajo.</p>
+<p><strong>Ventajas:</strong></p>
+<ul>
+<li>Comentarios precisos al fotograma, con código de tiempo y herramientas de dibujo, según su página comparativa.</li>
+<li>Integraciones nativas con Premiere Pro, After Effects, DaVinci Resolve Studio y Final Cut Pro.</li>
+<li>Revisores gratis en todos los planes; imágenes, PDF y audio en el mismo proyecto.</li>
+</ul>
+<p><strong>Limitaciones:</strong></p>
+<ul>
+<li>Se paga por usuario.</li>
+<li>Funciones de planificación de producción (storyboards, diagramas de Gantt) que quizá no necesites.</li>
+<li>Su página de precios no incluye galería de cliente con tu marca ni portfolio.</li>
+</ul>
+<p><strong>Precio:</strong> Free (2&nbsp;GB, 1 usuario). Pro, 10&nbsp;$ por usuario (desde 2&nbsp;TB; no indica el periodo de facturación). Unlimited, desde 400&nbsp;$/mes para 100 usuarios. Almacenamiento extra, 1&nbsp;TB por 10&nbsp;$/mes.</p>
+
+<h2>Filestage: mejor para agencias y marcas con aprobaciones formales</h2>
+<p>Filestage no es solo de vídeo: está pensado para aprobar todas las piezas de una campaña con varios revisores y plazos.</p>
+<p><strong>Mejor para:</strong> agencias y marcas con flujos formales de aprobación.</p>
+<p><strong>Ventajas:</strong></p>
+<ul>
+<li>Vídeo, imágenes, documentos, artes finales, HTML y audio en la misma herramienta de revisión.</li>
+<li>Grupos de revisores, fechas límite, comparación de versiones e informes de revisión.</li>
+</ul>
+<p><strong>Limitaciones:</strong></p>
+<ul>
+<li>Pensado y tarifado para equipos: Starter incluye 10 asientos.</li>
+<li>Sin galería de entrega al cliente ni portfolio.</li>
+<li>No hemos encontrado exportación a editores de vídeo en su documentación.</li>
+</ul>
+<p><strong>Precio:</strong> Free (2&nbsp;GB). Starter, 199&nbsp;$/mes (10 asientos, 1&nbsp;TB). Business, 329&nbsp;$/mes (3&nbsp;TB). Los planes anuales tienen dos meses gratis.</p>
+
+<h2>Wipster: mejor para revisores ilimitados con poco presupuesto</h2>
+<p>Wipster es la opción más barata de esta lista si lo que pesa es el número de revisores.</p>
+<p><strong>Mejor para:</strong> quien necesita revisores ilimitados con poco presupuesto.</p>
+<p><strong>Ventajas:</strong></p>
+<ul>
+<li>Revisores ilimitados en todos los planes.</li>
+<li>Integraciones con Premiere Pro y After Effects, según su página de precios.</li>
+</ul>
+<p><strong>Limitaciones:</strong></p>
+<ul>
+<li>Light son 50&nbsp;GB y un solo equipo.</li>
+<li>Su página de precios no menciona DaVinci Resolve ni Final Cut Pro.</li>
+<li>Sin entrega de fotografía ni portfolio.</li>
+</ul>
+<p><strong>Precio:</strong> Light, 9,95&nbsp;$/mes con facturación anual (11,95&nbsp;$ con facturación mensual), 50&nbsp;GB. Team, 19,95&nbsp;$/usuario/mes con facturación anual (25&nbsp;$ con facturación mensual), desde 250&nbsp;GB.</p>
+
+<h2>Dos más para foto y vídeo juntos</h2>
+<h3>Exportlab</h3>
+<p><strong>Mejor para:</strong> montadores que quieren el feedback del cliente dentro de DaVinci Resolve o Premiere, y contratos.</p>
+<p>Sus plugins importan el feedback como marcadores en la línea de tiempo y suben versiones nuevas desde Resolve y Premiere; exporta EDL para Resolve, y tiene contratos en todos los planes. El punto débil es el almacenamiento de vídeo: Creator, 14,99&nbsp;$/mes, 100&nbsp;GB de fotos y 10&nbsp;GB de vídeo, con 30 minutos al mes de transcodificación HD; Ultimate, 29,99&nbsp;$/mes, 250&nbsp;GB y 25&nbsp;GB. No publica los precios anuales (hasta un 18&nbsp;% de descuento). Dónde gana Positiva: almacenamiento de vídeo (250&nbsp;GB compartidos en Autor) y sin cuotas de transcodificación. Dónde pierde: Exportlab tiene el plugin.</p>
+<h3>Picflow</h3>
+<p><strong>Mejor para:</strong> equipos creativos que revisan foto y vídeo con notas dibujadas.</p>
+<p>Anotaciones precisas al fotograma, comentarios con código de tiempo, revisores sin cuenta e integración con Lightroom Classic. No hemos encontrado exportación a editores de vídeo. Plus, 12&nbsp;$/mes con facturación anual (144&nbsp;$/año) o 15&nbsp;$/mes con facturación mensual (100&nbsp;GB, vídeo Full HD); Pro, 18&nbsp;$/mes con facturación anual (216&nbsp;$/año) o 24&nbsp;$/mes con facturación mensual (1&nbsp;TB, 4K). Si eres fotógrafo, mira también nuestras <a href="/notas/alternativas-a-pixieset/">alternativas a Pixieset</a>.</p>
+
 <h2>Frame.io con Creative Cloud: mejor si ya pagas Adobe</h2>
 <p>Antes de cambiar de herramienta conviene mirar la que ya tienes: cualquier suscriptor de Creative Cloud que entre en Frame.io con su Adobe ID tiene incluidos, sin coste añadido, 100&nbsp;GB de almacenamiento, dos usuarios, cinco proyectos simultáneos y revisores ilimitados, según la página de Frame.io para Creative Cloud. Si el motivo para irte era el precio y trabajas con Adobe, puede que no haga falta irse.</p>
 <p><strong>Mejor para:</strong> montadores que ya pagan Creative Cloud y revisan con una persona.</p>
@@ -643,23 +703,23 @@ body="""
 <!-- @tabla frame-io -->
 
 <h2>Cómo decidir</h2>
-<p>Si tu flujo es de postproducción y grabas para la nube, Frame.io sigue siendo difícil de sustituir — y si ya pagas Creative Cloud, su plan gratuito mejorado quizá te baste. Si además de revisar publicas, Vimeo. Si tu archivo vive en Dropbox y revisas audio, Replay. Si prefieres dar el feedback hablando y dibujando sobre el corte, Flask. Y si quien tiene que opinar es tu cliente, no tu montador, y después de aprobar hay que entregar el trabajo con tu marca, <a href="/">Positiva</a> está construida para ese recorrido: puedes <a href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="nota_cierre">probarla gratis</a> con 15&nbsp;GB.</p>
+<p>Si tu flujo es de postproducción y grabas para la nube, Frame.io sigue siendo difícil de sustituir — y si ya pagas Creative Cloud, su plan gratuito mejorado quizá te baste. Si además de revisar publicas, Vimeo. Si quieres el feedback dentro de Resolve o Premiere con un plugin, Krock.io o Exportlab. Si apruebas campañas enteras con varios revisores, Filestage; si lo que pesa es el número de revisores, Wipster. Si tu archivo vive en Dropbox y revisas audio, Replay. Si prefieres dar el feedback hablando y dibujando sobre el corte, Flask. Y si quien tiene que opinar es tu cliente, no tu montador, y después de aprobar hay que entregar el trabajo con tu marca, <a href="/">Positiva</a> está construida para ese recorrido: puedes <a href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="nota_cierre">probarla gratis</a> con 15&nbsp;GB.</p>
 """,
 faq=[
 ('¿Qué alternativa a Frame.io permite comentar sobre el fotograma exacto?',
- 'Positiva y Vimeo lo documentan: Positiva (planes Autor y Estudio) con comentarios anclados al fotograma que se exportan como marcadores a DaVinci Resolve y Final Cut Pro, y Vimeo con comentarios de código de tiempo en la línea de tiempo. En Dropbox Replay solo la declaran para los comentarios hechos desde DaVinci Resolve. Flask anuncia feedback al fotograma («Frame-Perfect Feedback»), con dibujo y notas de voz o vídeo grabadas sobre el corte.'),
+ 'Positiva, Krock.io y Picflow documentan comentarios precisos al fotograma, y Vimeo comentarios con código de tiempo: Positiva (planes Autor y Estudio) con comentarios anclados al fotograma que se exportan como marcadores a DaVinci Resolve y Final Cut Pro, y Vimeo con comentarios de código de tiempo en la línea de tiempo. En Dropbox Replay solo la declaran para los comentarios hechos desde DaVinci Resolve. Flask anuncia feedback al fotograma («Frame-Perfect Feedback»), con dibujo y notas de voz o vídeo grabadas sobre el corte.'),
 ('¿Cuál sale más barata si mi cliente tiene que entrar a revisar?',
- 'Depende del modelo de precio, no de la tarifa. Frame.io, Vimeo y Dropbox Replay cobran por miembro, asiento o usuario; Flask cobra por miembro del equipo, pero sus revisores son gratis; en Positiva los revisores entran por enlace y no suman coste, así que el precio no cambia porque tu cliente sea una persona o un comité.'),
+ 'Depende del modelo de precio, no de la tarifa. Frame.io, Vimeo, Dropbox Replay y Krock.io cobran por miembro, asiento o usuario; Flask cobra por miembro del equipo, pero sus revisores son gratis; en Positiva los revisores entran por enlace y no suman coste, así que el precio no cambia porque tu cliente sea una persona o un comité.'),
 ('¿Alguna alternativa exporta los comentarios a mi editor?',
- 'Frame.io tiene panel de comentarios en Premiere Pro y exporta en CSV o texto; su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte. Dropbox Replay importa los comentarios como marcadores en Final Cut Pro y After Effects. Positiva los exporta como marcadores a DaVinci Resolve (EDL) y Final Cut Pro (FCPXML), en los planes Autor y Estudio. Vimeo permite descargarlos, pero no hemos encontrado integración con editores. Flask no tiene panel ni exportación de marcadores: las notas se leen en su enlace.'),
+ 'Frame.io tiene panel de comentarios en Premiere Pro y exporta en CSV o texto; su guía de la versión 4 dice que DaVinci Resolve no tendrá soporte. Dropbox Replay importa los comentarios como marcadores en Final Cut Pro y After Effects. Positiva los exporta como marcadores a DaVinci Resolve (EDL) y Final Cut Pro (FCPXML), en los planes Autor y Estudio. Krock.io tiene integraciones nativas con Premiere Pro, After Effects, DaVinci Resolve Studio y Final Cut Pro, y los plugins de Exportlab importan el feedback como marcadores en Resolve y Premiere. Wipster anuncia integraciones con Premiere Pro y After Effects. Vimeo permite descargarlos, pero no hemos encontrado integración con editores. Flask no tiene panel ni exportación de marcadores: las notas se leen en su enlace.'),
 ('¿Hay alguna que sirva también para fotografía?',
- 'Frame.io admite fotografía con visor propio y enlaces de revisión, y Positiva entrega y revisa fotografía y vídeo en la misma galería. Vimeo, Dropbox Replay y Flask son de vídeo (y Replay, también de audio).'),
+ 'Frame.io admite fotografía con visor propio y enlaces de revisión, y Positiva entrega y revisa fotografía y vídeo en la misma galería. Picflow y Exportlab también cubren foto y vídeo. Vimeo, Dropbox Replay y Flask son de vídeo (y Replay, también de audio).'),
 ('¿Qué alternativas están en español?',
  'Frame.io ofrece interfaz en diez idiomas incluido el español en sus experiencias actuales, y Vimeo en siete, español incluido. Positiva es española: panel, galerías y soporte en castellano, y datos alojados en la Unión Europea.'),
 ('¿Puedo usar Frame.io gratis?',
  'Sí, con límites: el plan gratuito son 2 GB, hasta 2 miembros y 2 proyectos. Si pagas Creative Cloud, Frame.io anuncia 100 GB, dos usuarios, cinco proyectos simultáneos y revisores ilimitados sin coste añadido.'),
 ],
-extra_foot='<p><strong>Datos actualizados:</strong> precios, planes, funcionalidades y límites comprobados el 17 de octubre de 2026 en las páginas oficiales de precios y los centros de ayuda de cada herramienta. Los precios en dólares son los de la edición estadounidense de cada web. Flask se comprobó el 22 de diciembre de 2026 en su <a href="https://flask.do/pricing" rel="noopener" target="_blank">página de precios</a> y sus <a href="https://flask.do/video-collaboration" rel="noopener" target="_blank">preguntas frecuentes</a>.</p>',
+extra_foot='<p><strong>Datos actualizados:</strong> precios, planes, funcionalidades y límites comprobados el 17 de octubre de 2026 en las páginas oficiales de precios y los centros de ayuda de cada herramienta. Los precios en dólares son los de la edición estadounidense de cada web. Fuentes de las demás: <a href=\"https://krock.io/pricing/\" rel=\"noopener\" target=\"_blank\">precios de Krock.io</a> · <a href=\"https://krock.io/compare/frameio-alternative/\" rel=\"noopener\" target=\"_blank\">Krock.io frente a Frame.io</a> · <a href=\"https://filestage.io/pricing/\" rel=\"noopener\" target=\"_blank\">precios de Filestage</a> · <a href=\"https://www.wipster.io/pricing\" rel=\"noopener\" target=\"_blank\">precios de Wipster</a> · <a href=\"https://exportlab.io/pricing\" rel=\"noopener\" target=\"_blank\">precios de Exportlab</a> · <a href=\"https://exportlab.io/feature-list\" rel=\"noopener\" target=\"_blank\">funciones de Exportlab</a> · <a href=\"https://picflow.com/pricing\" rel=\"noopener\" target=\"_blank\">precios de Picflow</a> · <a href=\"https://picflow.com/online-proofing\" rel=\"noopener\" target=\"_blank\">revisión en Picflow</a>. Las funciones de Krock.io salen de su propia página comparativa. Flask se comprobó el 22 de diciembre de 2026 en su <a href="https://flask.do/pricing" rel="noopener" target="_blank">página de precios</a> y sus <a href="https://flask.do/video-collaboration" rel="noopener" target="_blank">preguntas frecuentes</a>.</p>',
 ),
 
 # ══ 5 · ARCADINA ══════════════════════════════════════════════════
