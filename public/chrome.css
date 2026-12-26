@@ -75,6 +75,11 @@ body.menu-abierto{overflow:hidden}
 nav.top .links>a,nav.top .dd-b{white-space:nowrap}
 @media(max-width:1279px){nav.top .links{display:none}nav.top .burger{display:grid}}
 @media(max-width:600px){nav.top .acc .btn.ghost{display:none}}
+/* El CTA nunca se parte en dos líneas y su texto va centrado (26/12/2026: en 360–390 px salía en dos líneas y a la izquierda). */
+nav.top .btn,.menu-m .btn{white-space:nowrap;justify-content:center;text-align:center}
+/* Móvil estrecho (≤419 px): con el CTA en una línea, logo + EN + CTA + hamburguesa medían 408 px.
+   Se aprieta solo este tramo (relleno y letra del CTA, huecos, rótulo del logo); ningún texto cambia. */
+@media(max-width:419px){nav.top .inner{gap:10px;padding-inline:14px}nav.top .acc{gap:4px}nav.top .lang{padding:8px 6px}nav.top .acc .btn{padding:9px 12px;font-size:13px}nav.top .logo{gap:8px}nav.top .logo span{font-size:12px;letter-spacing:.18em}nav.top .burger{width:40px;height:40px}}
 
 /* ── CTA flotante «Prueba Positiva gratis» ────────────────────────────────
    Lo crea positiva.js en todas las páginas menos /soporte/. Aparece tras
