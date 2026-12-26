@@ -27,7 +27,7 @@ const ORIGIN = 'https://positiva.studio';
 const CHECK = process.argv.includes('--check');
 
 // Carpetas que nunca contienen páginas
-const SKIP_DIRS = new Set(['assets', 'fonts', 'img', 'js', 'video', 'soporte-assets', 'new']); // 'new': nueva web en pruebas (noindex), fuera del sitemap
+const SKIP_DIRS = new Set(['assets', 'fonts', 'img', 'js', 'video', 'soporte-assets', 'new', 'sorteo']); // 'sorteo': bases del sorteo, noindex y fuera del sitemap a propósito. // 'new': nueva web en pruebas (noindex), fuera del sitemap
 
 const fileFor = (urlPath) => {
   const rel = urlPath.replace(/^\/|\/$/g, '');

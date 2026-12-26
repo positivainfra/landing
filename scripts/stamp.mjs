@@ -27,6 +27,8 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PAGES = [
   'public/novedades/index.html',
   'public/legal/extension/index.html',
+  // Bases del sorteo de Instagram (26/12/2026): escrita a mano, noindex y fuera del menú y del sitemap.
+  'public/sorteo/index.html',
   // Legales, en los dos idiomas: las GENERA SHOWCASEBRAIN (frontend/scripts/
   // legales-landing.tsx) desde el texto de la app. Ese guion va ANTES que este:
   // escribe la página con los marcadores vacíos y el hreflang de su pareja, y

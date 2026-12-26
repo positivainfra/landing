@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bases del sorteo · Positiva</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#F1F0EC">
+<link rel="canonical" href="https://positiva.studio/sorteo/">
+<meta property="og:title" content="Bases del sorteo · Positiva">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://positiva.studio/sorteo/">
+<meta property="og:image" content="https://positiva.studio/assets/og.png?v=2">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/soporte/soporte.css">
+<style>.doc-legal{display:block;padding-top:clamp(110px,14vh,150px);padding-bottom:var(--pv-s8)}.doc-legal .art{max-width:820px;margin:0 auto}.legal-fecha{font-family:var(--pv-mono);font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--pv-tinta-30);margin-top:var(--pv-s3)}.doc-legal .prosa th{white-space:normal}.doc-legal .prosa th,.doc-legal .prosa td{padding-left:var(--pv-s3);padding-right:var(--pv-s3)}.legal-cortesia{font-size:14px;color:var(--pv-tinta-60);margin-top:var(--pv-s3)}</style>
+<!-- Analítica · Umami autoalojado (tracker servido en /stats). -->
+<script defer src="https://analytics.labbo.studio/stats" data-website-id="ddf13c3b-1f69-4fac-bd38-4629c55611bd"></script>
+<script defer src="/js/analytics.js"></script>
+<link rel="stylesheet" href="/docs.css">
+</head>
+<body class="pagina-articulo">
+
+<!-- pv:nav -->
+<!-- ════════════════════════════════════════════════════════════════
+     NAV DE LA WEB · fuente única: partials/chrome-nav.html
+     Lo usan gen.py (páginas de scripts/new-web/pages/) y `npm run stamp`
+     (blog, soporte, novedades y legales). Edita AQUÍ y ejecuta ambos.
+     ════════════════════════════════════════════════════════════════ -->
+<link rel="stylesheet" href="/chrome.css">
+<!-- Google Ads (gtag.js) · Consent Mode v2 con TODO DENEGADO por defecto y sin
+     banner: no se escribe ni se lee ninguna cookie en el navegador del visitante
+     (coherente con /privacidad/). Google recibe pings anónimos sin identificadores
+     y modela las conversiones. NO cambiar estos 'denied' ni añadir un banner que
+     los actualice sin revisar antes la política de privacidad. -->
+<script>
+document.documentElement.classList.add('js');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 0
+});
+gtag('set', 'ads_data_redaction', true);
+gtag('set', 'url_passthrough', false);
+gtag('js', new Date());
+gtag('config', 'AW-617896664');
+
+/* Conversión de Google Ads: «registro» (clientes potenciales).
+   Se dispara al pinchar cualquier enlace a app.positiva.studio/registro (los de
+   login apuntan a la raíz de la app y quedan fuera).
+   Sin bloquear la navegación: transport beacon sobrevive al cambio de página. */
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') { window.location = url; }
+  };
+  gtag('event', 'conversion', {
+    'send_to': 'AW-617896664/J1C6CLaa9e8cENi10aYC',
+    'event_callback': callback
+  });
+  return false;
+}
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="https://app.positiva.studio/registro"]');
+  if (!a || a.classList.contains('nav-login') || a.hasAttribute('data-no-conv')) return;
+  try {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-617896664/J1C6CLaa9e8cENi10aYC',
+      'transport_type': 'beacon'
+    });
+  } catch (_) {}
+}, { passive: true });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-617896664"></script>
+<a class="saltar-n" href="#contenido">Saltar al contenido</a>
+<nav class="top" id="nav" aria-label="Principal"><div class="wrap inner">
+  <a href="/" class="logo" aria-label="Positiva, inicio"><svg viewBox="-2 -2 56 59" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M12 0 H40 A12 12 0 0 1 52 12 V29 A12 12 0 0 1 40 41 H12 A12 12 0 0 1 0 29 V12 A12 12 0 0 1 12 0 Z M10 10 H42 V31 H10 Z"/><path fill="currentColor" d="M0 20 H10 V50 A5 5 0 0 1 5 55 A5 5 0 0 1 0 50 Z"/><circle cx="26" cy="20.5" r="3.8" fill="#C98A2B"/></svg><span>Positiva<b>.</b></span></a>
+  <div class="links">
+    <a href="/galerias/">Entrega</a>
+    <div class="dd">
+      <button class="dd-b" type="button" aria-expanded="false" aria-controls="dd-revision">Revisión<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dd-p" id="dd-revision">
+        <a href="/revision-video/"><b>Revisión de vídeo</b><span>Comentarios en el fotograma exacto, exportables a DaVinci Resolve y Final Cut Pro</span></a>
+        <a href="/revision-foto/"><b>Revisión de fotos</b><span>Favoritas y comentarios foto a foto, en tu panel al momento</span></a>
+      </div>
+    </div>
+    <a href="/archivos/">Archivos</a>
+    <a href="/portfolio/">Portfolio</a>
+    <a href="/reels/">Reels y carruseles</a>
+    <div class="dd">
+      <button class="dd-b" type="button" aria-expanded="false" aria-controls="dd-casos">Casos de uso<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dd-p" id="dd-casos">
+        <a href="/freelance/"><b>Freelance</b><span>Entrega, revisión, archivos y portfolio en una sola cuota</span></a>
+        <a href="/bodas/"><b>Bodas</b><span>La boda completa, fotos y vídeo, con un enlace que no caduca</span></a>
+        <a href="/productoras/"><b>Productoras de vídeo</b><span>Revisión por fotograma con varios interlocutores y entrega del máster</span></a>
+      </div>
+    </div>
+    <a href="/precios/">Precios</a>
+    <a href="/notas/">Blog</a>
+  </div>
+  <div class="acc">
+    <a class="lang" href="/en/" hreflang="en" lang="en" data-lang-switch title="English">EN</a>
+    <a class="btn ghost" href="https://app.positiva.studio" data-no-conv>Entrar</a>
+    <a class="btn" href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="nav">Empieza gratis</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-m" aria-label="Abrir menú"><span></span></button>
+  </div>
+</div></nav>
+<div class="menu-m" id="menu-m" hidden>
+  <a href="/galerias/">Entrega</a>
+  <a href="/revision-video/">Revisión de vídeo</a>
+  <a href="/revision-foto/">Revisión de fotos</a>
+  <a href="/archivos/">Archivos</a>
+  <a href="/portfolio/">Portfolio</a>
+  <a href="/reels/">Reels y carruseles</a>
+  <a href="/precios/">Precios</a>
+  <span class="sub">Casos de uso</span>
+  <a class="sm" href="/freelance/">Freelance</a>
+  <a class="sm" href="/bodas/">Bodas</a>
+  <a class="sm" href="/productoras/">Productoras de vídeo</a>
+  <span class="sub">Recursos</span>
+  <a class="sm" href="/notas/">Blog</a>
+  <a class="sm" href="/soporte/es/">Soporte</a>
+  <a class="sm" href="/sobre-nosotros/">Sobre nosotros</a>
+  <a class="sm" href="/en/" hreflang="en" lang="en" data-lang-switch>English</a>
+  <div class="cta"><a class="btn" href="https://app.positiva.studio/registro" data-ev="cta_register_click" data-ev-place="menu">Empieza gratis</a><a class="btn ghost" href="https://app.positiva.studio" data-no-conv>Entrar en tu panel</a></div>
+</div>
+<!-- /pv:nav -->
+
+<main id="contenido">
+<div class="wrap doc-legal">
+  <article class="art">
+    <h1>Bases del sorteo de Positiva</h1>
+    <div class="prosa">
+<h2 id="1-organizador">1. Organizador</h2>
+<p>El sorteo lo organiza Rodrigo Márquez Rapela, con domicilio en Valencia, titular de Positiva (@positiva.studio_). Sus datos completos de identificación están en el <a href="/aviso-legal/">Aviso legal</a> (positiva.studio/aviso-legal/). Contacto: <a href="mailto:hola@positiva.studio">hola@positiva.studio</a>.</p>
+<h2 id="2-objeto">2. Objeto</h2>
+<p>Sorteo gratuito para dar a conocer Positiva, plataforma de entrega de fotos y vídeo, revisión con el cliente, archivos, portfolio y creación de reels. Participar no exige ninguna compra.</p>
+<h2 id="3-fechas-y-ambito">3. Fechas y ámbito</h2>
+<ul><li>Inicio: 26 de diciembre de 2026, al publicarse el reel del sorteo en Instagram.</li>
+<li>Fin: 5 de enero de 2027 a las 23:59, hora peninsular española.</li>
+<li>Sorteo y anuncio de ganadores: 6 de enero de 2027.</li>
+<li>Ámbito: España.</li>
+</ul>
+<h2 id="4-quien-puede-participar">4. Quién puede participar</h2>
+<p>Personas físicas mayores de 18 años residentes en España, con una cuenta de Instagram propia y real. No pueden participar el organizador ni sus colaboradores en el sorteo.</p>
+<h2 id="5-como-participar">5. Cómo participar</h2>
+<p>Para participar hay que cumplir los cuatro pasos antes de la fecha de fin:</p>
+<ol><li>Seguir a @positiva.studio_ en Instagram.</li>
+<li>Crear una cuenta gratuita en Positiva (<a href="https://app.positiva.studio/registro">app.positiva.studio/registro</a>) y confirmar el email.</li>
+<li>Comentar el reel del sorteo mencionando a 2 compañeros fotógrafos/filmmakers.</li>
+<li>Compartir el reel del sorteo en stories mencionando a @positiva.studio_.</li>
+</ol>
+<p>Para optar además al plan Estudio hay que cumplir un quinto paso antes de la fecha de fin:</p>
+<ol start="5"><li>Crear al menos una galería en Positiva y generar su enlace para compartir.</li>
+</ol>
+<p>Cada persona participa una sola vez, aunque comente varias veces. Si la cuenta de Instagram es privada, el organizador podrá pedir una captura de la story para comprobar el paso 4.</p>
+<h2 id="6-premios">6. Premios</h2>
+<table>
+<thead><tr><th>Premio</th><th>Unidades</th><th>Valor por unidad (sin IVA)</th></tr></thead>
+<tbody>
+<tr><td>Plan Estudio de Positiva durante 12 meses</td><td>1</td><td>219 €</td></tr>
+<tr><td>Plan Autor de Positiva durante 12 meses</td><td>2</td><td>89 €</td></tr>
+</tbody>
+</table>
+<ul><li>El premio se activa en la cuenta de Positiva del ganador.</li>
+<li>No se puede canjear por dinero ni ceder a otra persona.</li>
+<li>Si el ganador ya tiene un plan de pago, los 12 meses se añaden a continuación de su periodo actual.</li>
+<li>Al terminar los 12 meses la cuenta pasa al plan Gratis, salvo que el ganador contrate un plan. Se aplican los <a href="/terminos/">Términos</a> de Positiva.</li>
+</ul>
+<h2 id="7-eleccion-de-ganadores">7. Elección de ganadores</h2>
+<ul><li>El sorteo se hace el 6 de enero de 2027 con una herramienta de selección aleatoria sobre los comentarios del reel, y se graba en vídeo.</li>
+<li>Primero se sortea el plan Estudio: se extrae un comentario al azar y, si su autor cumple los cinco pasos, gana el plan Estudio. Si no los cumple, se extrae otro, hasta encontrar a quien los cumpla.</li>
+<li>Después se sortean, de la misma forma, los dos planes Autor entre el resto de participantes que cumplan los cuatro primeros pasos.</li>
+<li>Los requisitos se comprueban con cada persona extraída por mensaje directo antes de anunciarla como ganadora. Para ello debe indicar el email de su cuenta de Positiva en un plazo de 5 días naturales. El organizador comprobará que la cuenta se creó antes de la fecha de fin y que se cumplen los requisitos.</li>
+<li>Una misma persona solo puede ganar un premio.</li>
+<li>Se extraen dos suplentes por premio.</li>
+<li>Si una persona extraída no responde en plazo o no cumple los requisitos, el premio pasa al primer suplente. Si tampoco hay suplente válido, el premio queda desierto.</li>
+<li>Los ganadores se anuncian en la cuenta de Instagram de Positiva.</li>
+</ul>
+<h2 id="8-participaciones-no-validas">8. Participaciones no válidas</h2>
+<p>El organizador puede excluir las participaciones con cuentas falsas o creadas solo para sorteos, las que usen medios automáticos y los comentarios ofensivos o ajenos al sorteo.</p>
+<h2 id="9-fiscalidad">9. Fiscalidad</h2>
+<p>Ningún premio supera los 300 €, por lo que no se practica retención de IRPF. El ganador es responsable de declarar el premio si le corresponde.</p>
+<h2 id="10-instagram">10. Instagram</h2>
+<p>Instagram no patrocina, avala ni administra este sorteo, ni está asociado a él. Los participantes exoneran a Instagram de toda responsabilidad y aceptan que la información que facilitan la reciben del organizador y no de Instagram.</p>
+<h2 id="11-proteccion-de-datos">11. Protección de datos</h2>
+<ul><li>Responsable: Rodrigo Márquez Rapela, <a href="mailto:hola@positiva.studio">hola@positiva.studio</a>.</li>
+<li>Datos tratados: nombre de usuario de Instagram, comentario y, en el caso de las personas extraídas, el email de su cuenta de Positiva.</li>
+<li>Finalidad: gestionar el sorteo, comprobar los requisitos, comunicar y entregar los premios.</li>
+<li>Base jurídica: el consentimiento del participante al participar.</li>
+<li>Publicación: el nombre de usuario de Instagram de los ganadores se publica en la cuenta de Positiva.</li>
+<li>Conservación: hasta la entrega de los premios y durante los plazos legales de reclamación.</li>
+<li>Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a <a href="mailto:hola@positiva.studio">hola@positiva.studio</a>. También se puede reclamar ante la Agencia Española de Protección de Datos.</li>
+<li>Más información: <a href="/privacidad/">positiva.studio/privacidad/</a>.</li>
+</ul>
+<p>La cuenta de Positiva se rige por sus propios <a href="/terminos/">Términos</a> y su <a href="/privacidad/">Política de Privacidad</a>.</p>
+<h2 id="12-cambios-y-cancelacion">12. Cambios y cancelación</h2>
+<p>El organizador puede modificar, suspender o cancelar el sorteo por causa justificada, y lo comunicará en la cuenta de Instagram de Positiva y en esta página.</p>
+<h2 id="13-aceptacion-y-ley-aplicable">13. Aceptación y ley aplicable</h2>
+<p>Participar supone aceptar estas bases. Se rigen por la legislación española. Cualquier controversia se resolverá ante los juzgados que correspondan según la normativa de consumidores.</p>
+    </div>
+  </article>
+</div>
+</main>
+
+<!-- pv:footer -->
+<!-- ════════════════════════════════════════════════════════════════
+     PIE COMÚN · fuente única: partials/chrome-footer.html
+     Edita AQUÍ y ejecuta `npm run stamp` para propagarlo a todas
+     las páginas. Sirve de mapa del sitio: cada página pública real
+     debe estar enlazada aquí (SEO + LLMs leen esto).
+     ════════════════════════════════════════════════════════════════ -->
+<style data-pv-chrome="footer">
+footer{padding:var(--pv-s8) 0 var(--pv-s6);border-top:1px solid var(--pv-linea);overflow:hidden}
+.footcols{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--pv-s6);
+  margin-bottom:var(--pv-s8);
+}
+.footcols h3{
+  font-family:var(--pv-mono);font-size:11px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--pv-tinta-60);margin:0 0 var(--pv-s3);
+}
+.footcols a{
+  display:block;font-family:var(--pv-sans);font-size:14px;color:var(--pv-tinta-60);
+  text-decoration:none;padding:4px 0;transition:color .18s;
+}
+.footcols a:hover{color:var(--pv-tinta)}
+.footer-word{
+  display:flex;align-items:center;gap:clamp(14px,2.4vw,36px);
+  font-family:'Space Mono',ui-monospace,monospace;font-weight:700;
+  letter-spacing:.18em;text-transform:uppercase;
+  font-size:clamp(15px,3.9vw,58px);line-height:1;color:var(--pv-tinta);
+  white-space:nowrap;
+}
+.footer-word svg{height:.92em;width:auto;flex:none}
+.footer-word span{color:var(--pv-ambar)}
+.footer-entidad{margin-top:var(--pv-s7);font-size:12.5px;line-height:1.6;color:var(--pv-tinta-60);max-width:78ch}
+.footer-meta{
+  display:flex;justify-content:space-between;gap:var(--pv-s4);flex-wrap:wrap;
+  margin-top:var(--pv-s7);padding-top:var(--pv-s5);border-top:1px solid var(--pv-linea);
+  font-size:14px;color:var(--pv-tinta-60);
+}
+.footer-meta a{color:var(--pv-tinta-60);text-decoration:none}
+.footer-meta a:hover{color:var(--pv-tinta)}
+@media(max-width:760px){
+  .footcols{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--pv-s5) var(--pv-s4)}
+}
+</style>
+
+<footer>
+  <div class="wrap">
+    <div class="footcols">
+      <div>
+        <h3>Galerías para clientes</h3>
+        <a href="/galerias/">Entrega tu trabajo</a>
+        <a href="/revision-video/">Revisión de vídeo</a>
+        <a href="/revision-foto/">Revisión de fotografías</a>
+        <a href="/portfolio/">Portfolio público</a>
+        <a href="/reels/">Reels y carruseles</a>
+        <a href="/precios/">Precios</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+      </div>
+      <div>
+        <h3>Casos de uso</h3>
+        <a href="/freelance/">Para profesionales freelance</a>
+        <a href="/bodas/">Para fotógrafos y videógrafos de bodas</a>
+        <a href="/productoras/">Para productoras de vídeo</a>
+      </div>
+      <div>
+        <h3>Comparativas</h3>
+        <a href="/positiva-vs-pictime-vs-pixieset/">Positiva vs Pic-Time · Pixieset</a>
+        <a href="/positiva-vs-arcadina/">Positiva vs Arcadina</a>
+        <a href="/positiva-vs-dropbox/">Positiva vs Dropbox</a>
+        <a href="/positiva-vs-google-drive/">Positiva vs Google Drive</a>
+        <a href="/positiva-vs-wetransfer/">Positiva vs WeTransfer</a>
+      </div>
+      <div>
+        <h3>Recursos</h3>
+        <a href="/soporte/es/">Soporte</a>
+        <a href="/novedades/">Novedades</a>
+        <a href="/notas/">Blog</a>
+        <a href="/sobre-nosotros/">Sobre nosotros</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang-switch>English</a>
+        <a href="https://app.positiva.studio" data-no-conv>Accede a tu panel</a>
+        <a href="https://app.positiva.studio/registro">Empieza gratis</a>
+        <a href="mailto:hola@positiva.studio">Contacto</a>
+        <a href="/aviso-legal/">Aviso legal</a>
+        <a href="/privacidad/">Privacidad</a>
+        <a href="/terminos/">Términos</a>
+      </div>
+    </div>
+    <div class="footer-word">
+      <svg viewBox="-2 -2 56 59" aria-hidden="true">
+        <path fill-rule="evenodd" fill="currentColor" d="M12 0 H40 A12 12 0 0 1 52 12 V29 A12 12 0 0 1 40 41 H12 A12 12 0 0 1 0 29 V12 A12 12 0 0 1 12 0 Z M10 10 H42 V31 H10 Z"/>
+        <path fill="currentColor" d="M0 20 H10 V50 A5 5 0 0 1 5 55 A5 5 0 0 1 0 50 Z"/>
+        <circle cx="26" cy="20.5" r="3.8" fill="var(--pv-ambar)"/>
+      </svg>
+      Positiva<span>.</span>
+    </div>
+    <p class="footer-entidad">Positiva es una plataforma española de galerías para fotógrafos, videógrafos y productoras: entrega de fotos y vídeo, revisión con el cliente, comentarios exportados como marcadores a DaVinci Resolve y Final Cut Pro, envío y solicitud de archivos, y un portfolio web público hecho con tus entregas.</p>
+    <div class="footer-meta">
+      <span>Positiva · <span style="font-family:var(--pv-mono);font-size:12px">positiva.studio</span> · Hecha en España · Se gestiona, se mejora y se factura desde Europa</span>
+      <span><a href="mailto:hola@positiva.studio">hola@positiva.studio</a></span>
+    </div>
+    <script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://positiva.studio/#org",
+      "name": "Positiva",
+      "url": "https://positiva.studio/",
+      "logo": "https://positiva.studio/assets/og.png",
+      "description": "Positiva es una plataforma española de galerías para fotógrafos, videógrafos y productoras: entrega de fotos y vídeo, revisión con el cliente, comentarios exportados como marcadores a DaVinci Resolve y Final Cut Pro, envío y solicitud de archivos, y un portfolio web público hecho con tus entregas.",
+      "email": "hola@positiva.studio",
+      "foundingLocation": { "@type": "Place", "name": "Valencia, España" },
+      "founder": { "@type": "Person", "name": "Rodrigo Márquez" },
+      "areaServed": "ES",
+      "knowsLanguage": ["es", "en"],
+      "sameAs": [
+        "https://www.youtube.com/channel/UCDfdc7rUgmT_ImBDUzT48jg",
+        "https://www.linkedin.com/company/positiva-studio/",
+        "https://instagram.com/positiva.studio_"
+      ]
+    }</script>
+  </div>
+</footer>
+
+<script>
+/* ── Vídeos del sitio: reproducción automática en bucle mientras están en
+   pantalla y pausa al salir — mismo comportamiento en móvil y escritorio.
+   Quedan fuera: la historia de la home (.hst), las tarjetas de la home
+   (.qcard) y el showcase (#reelvid), que tienen su propio control, los
+   vídeos con controles y los marcados con data-noauto. ── */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  const vids = Array.prototype.filter.call(
+    document.querySelectorAll('video[loop][muted]:not([controls]):not([data-noauto])'),
+    (v) => !v.closest('.hst') && !v.closest('.qcard') && v.id !== 'reelvid'
+  );
+  if (!vids.length) return;
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    const v = e.target;
+    if (e.isIntersecting) { v.play().catch(() => {}); }
+    else if (!v.paused) { v.pause(); }
+  }), { threshold: 0.25, rootMargin: '100px 0px' });
+  vids.forEach((v) => { v.muted = true; v.playsInline = true; io.observe(v); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) vids.forEach(v => v.pause()); });
+})();
+</script>
+<!-- /pv:footer -->
+
+<script src="/positiva.js" defer></script>
+</body>
+</html>
