@@ -145,6 +145,26 @@ document.addEventListener('click', function (e) {
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-617896664"></script>
 <a class="saltar-n" href="#contenido">Saltar al contenido</a>
+<!-- barra-sorteo · solo ES. Se apaga sola el 06/01/2027 a las 00:00 de Madrid. stamp.mjs la quita de
+     /sorteo/ y de las tres legales (SIN_BARRA). Para retirarla: borra este bloque y ejecuta gen.py y stamp.
+     Nace oculta y se enseña antes del primer pintado: pasada la fecha no llega a verse. Si la página
+     sigue abierta a esa hora se vacía sin quitar su hueco, para que nada salte. -->
+<div class="barra-sorteo" id="barra-sorteo" hidden><a href="https://www.instagram.com/share/DsUFIxTFf" target="_blank" rel="noopener" data-ev="sorteo-barra"><span class="largo">Sorteo: 1 año de Positiva gratis para 3 fotógrafos o filmmakers. Hasta el 5 de enero.</span><span class="corto">Sorteo: 1 año de Positiva gratis.</span> <b>Participa →</b></a></div>
+<script>
+(function(){
+  var b=document.getElementById('barra-sorteo'),fin=Date.parse('2027-01-06T00:00:00+01:00');
+  if(!b||Date.now()>=fin)return;
+  b.hidden=false;
+  var mira=function(){if(Date.now()>=fin)b.style.visibility='hidden'};
+  setTimeout(mira,Math.min(fin-Date.now(),2147483647));
+  document.addEventListener('visibilitychange',mira);addEventListener('pageshow',mira);
+  /* el menú móvil empieza bajo la cabecera, esté donde esté */
+  document.addEventListener('click',function(e){
+    if(e.target.closest&&e.target.closest('.burger'))document.documentElement.style.setProperty('--n-nav-y',document.getElementById('nav').getBoundingClientRect().top+'px');
+  },true);
+})();
+</script>
+<!-- /barra-sorteo -->
 <nav class="top" id="nav" aria-label="Principal"><div class="wrap inner">
   <a href="/" class="logo" aria-label="Positiva, inicio"><svg viewBox="-2 -2 56 59" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M12 0 H40 A12 12 0 0 1 52 12 V29 A12 12 0 0 1 40 41 H12 A12 12 0 0 1 0 29 V12 A12 12 0 0 1 12 0 Z M10 10 H42 V31 H10 Z"/><path fill="currentColor" d="M0 20 H10 V50 A5 5 0 0 1 5 55 A5 5 0 0 1 0 50 Z"/><circle cx="26" cy="20.5" r="3.8" fill="#C98A2B"/></svg><span>Positiva<b>.</b></span></a>
   <div class="links">

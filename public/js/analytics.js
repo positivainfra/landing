@@ -28,6 +28,7 @@
     CTA_REGISTER_CLICK:     'cta_register_click',
     COMPARISON_OPENED:      'comparison_opened',
     GALLERY_DEMO_OPENED:    'gallery_demo_opened',
+    SORTEO_BARRA:           'sorteo-barra',
     // Permanencia y profundidad (28/10/2026). Ver el bloque MEDIR LA LECTURA.
     TIEMPO_5S:              'tiempo_5s',
     TIEMPO_15S:             'tiempo_15s',

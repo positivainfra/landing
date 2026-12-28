@@ -54,6 +54,10 @@ const CHROME = {
   en: { nav: parcial('chrome-nav.en.html'), footer: parcial('chrome-footer.en.html') },
 };
 
+// La barra del sorteo vive en chrome-nav.html; estas páginas reciben el nav sin ella.
+const SIN_BARRA = new Set(['sorteo', 'aviso-legal', 'privacidad', 'terminos'].map((p) => `public/${p}/index.html`));
+const sinBarra = (nav) => nav.replace(/<!-- barra-sorteo [\s\S]*?<!-- \/barra-sorteo -->\n/, '');
+
 const stamp = (html, tag, content, file) => {
   const re = new RegExp(`<!-- pv:${tag} -->[\\s\\S]*?<!-- /pv:${tag} -->`);
   if (!re.test(html)) throw new Error(`${file}: falta el marcador pv:${tag}`);
@@ -66,7 +70,7 @@ for (const page of PAGES) {
   const before = readFileSync(path, 'utf8');
   const lang = /<html lang="en"/.test(before) ? 'en' : 'es';
   const otro = lang === 'en' ? 'es' : 'en';
-  let after = stamp(before, 'nav', CHROME[lang].nav, page);
+  let after = stamp(before, 'nav', SIN_BARRA.has(page) ? sinBarra(CHROME[lang].nav) : CHROME[lang].nav, page);
   after = stamp(after, 'footer', CHROME[lang].footer, page);
   // Selector de idioma (cabecera, menú móvil y pie): si la página declara su gemela en
   // el otro idioma (<link rel="alternate" hreflang="en|es">, lo ponen gen-notas.py y el
