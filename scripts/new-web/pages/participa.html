@@ -1,0 +1,62 @@
+<!--
+title: Gana un año de Positiva · Sorteo
+description: Sorteamos 1 plan Estudio y 2 planes Autor de Positiva, de 12 meses cada uno. Hasta el 5 de enero.
+path: /participa/
+robots: noindex, follow
+cabecera: minima
+-->
+<style>
+/* Solo de esta página. A 390×844, el primer paso se tiene que ver sin scroll. */
+nav.top{position:static} /* solo lleva el logo: no acompaña al scroll */
+.pt{max-width:640px;margin-inline:auto;padding-block:clamp(20px,5vw,72px) clamp(48px,7vw,88px)}
+.pt .btn{transition:none;justify-content:center}
+.pt .btn:hover{transform:none}
+.pt h1{font-family:var(--display);font-size:clamp(42px,6.4vw,76px);line-height:1;letter-spacing:-.02em;margin-top:14px}
+.pt .lede{margin-top:16px}
+.pt .btn.reg{background:var(--ambar);border-color:var(--ambar);color:var(--sala);margin-top:24px;font-size:16px}
+.pt .btn.reg:hover{background:var(--pv-ambar-hover)}
+.pt .fine{font-family:var(--mono);font-size:12px;color:var(--tinta-2);margin-top:10px}
+.pt h2{font-family:var(--display);font-size:clamp(28px,3vw,38px);line-height:1.1;margin-top:clamp(32px,5vw,56px)}
+.pt ol{list-style:none;counter-reset:p;margin:14px 0 0;padding:0}
+.pt li{counter-increment:p;display:flex;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--linea)}
+.pt li:last-child{border-bottom:1px solid var(--linea)}
+.pt li::before{content:counter(p);font-family:var(--display);font-size:24px;line-height:1;color:var(--ambar-ink);flex:none;width:16px}
+.pt li a,.pt .bases a,.pt .fin a{color:var(--ambar-ink);text-underline-offset:3px}
+.pt .nota{margin-top:20px;padding:16px 18px;border-radius:12px;background:var(--ambar-luz);font-size:15.5px}
+.pt .btn.ghost{margin-top:24px}
+.pt .fin{margin-top:28px;font-size:19px;padding:20px 22px;border-radius:12px;background:var(--ambar-luz)}
+.pt .bases{margin-top:32px;font-size:13.5px;line-height:1.6;color:var(--tinta-2)}
+@media(max-width:600px){.pt .btn{width:100%}.pt .fine{text-align:center}}
+</style>
+<div class="wrap"><section class="pt">
+  <span class="eyebrow">Sorteo · hasta el 5 de enero</span>
+  <h1>Gana un año de Positiva</h1>
+  <p class="lede">Entrega foto y vídeo a tus clientes con tu marca: galerías, revisión, archivos y portfolio. Sorteamos 1 plan Estudio y 2 planes Autor, de 12 meses cada uno.</p>
+  <div id="pt-abierto">
+    <a class="btn reg" href="https://app.positiva.studio/registro?utm_source=instagram&utm_medium=social&utm_campaign=sorteo-dic26" data-ev="sorteo-registro">Crear mi cuenta gratis</a>
+    <p class="fine">Sin tarjeta. 15 GB gratis.</p>
+    <h2>Cómo participar</h2>
+    <ol>
+      <li><span>Crea tu cuenta gratis y confirma el email.</span></li>
+      <li><span>Sigue a <a href="https://www.instagram.com/positiva.studio_/" target="_blank" rel="noopener">@positiva.studio_</a> en Instagram.</span></li>
+      <li><span>Comenta el reel del sorteo mencionando a 2 compañeros fotógrafos o filmmakers.</span></li>
+      <li><span>Comparte el reel en tus stories mencionando a @positiva.studio_.</span></li>
+    </ol>
+    <p class="nota">¿Quieres optar también al plan Estudio? Crea tu primera galería y genera su enlace para compartir.</p>
+    <a class="btn ghost" href="https://www.instagram.com/reel/Dhdo5VMImcK/" target="_blank" rel="noopener" data-ev="sorteo-reel">Ver el reel</a>
+  </div>
+  <p class="fin" id="pt-cerrado" hidden>El sorteo ha terminado. Anunciamos a los ganadores en <a href="https://www.instagram.com/positiva.studio_/" target="_blank" rel="noopener">Instagram</a>.</p>
+  <script>
+  /* Desde el 06/01/2027 a las 00:00 de Madrid: el aviso en lugar del botón y los pasos. Corre antes del
+     primer pintado; con la página abierta a esa hora, cambia sola. La misma fecha que la barra del sorteo. */
+  (function(){
+    var fin=Date.parse('2027-01-06T00:00:00+01:00');
+    var mira=function(){if(Date.now()<fin)return;
+      document.getElementById('pt-abierto').hidden=true;document.getElementById('pt-cerrado').hidden=false};
+    mira();
+    if(Date.now()<fin)setTimeout(mira,Math.min(fin-Date.now(),2147483647));
+    document.addEventListener('visibilitychange',mira);addEventListener('pageshow',mira);
+  })();
+  </script>
+  <p class="bases">Hasta el 5 de enero a las 23:59, hora peninsular. Ganadores, el 6 de enero. Mayores de 18 años residentes en España. Instagram no patrocina, avala ni administra este sorteo. <a href="/sorteo/">Bases completas</a></p>
+</section></div>

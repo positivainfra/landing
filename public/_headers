@@ -8,6 +8,10 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Página de campaña del sorteo: fuera de los buscadores (además de su meta robots)
+/participa/*
+  X-Robots-Tag: noindex
+
 # HTML y todo lo demás
 /*
   X-Content-Type-Options: nosniff

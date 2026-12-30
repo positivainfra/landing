@@ -55,7 +55,8 @@ const CHROME = {
 };
 
 // La barra del sorteo vive en chrome-nav.html; estas páginas reciben el nav sin ella.
-const SIN_BARRA = new Set(['sorteo', 'aviso-legal', 'privacidad', 'terminos'].map((p) => `public/${p}/index.html`));
+// /participa/ la genera gen.py (cabecera mínima, ya sin barra): está aquí por si algún día se estampa.
+const SIN_BARRA = new Set(['sorteo', 'participa', 'aviso-legal', 'privacidad', 'terminos'].map((p) => `public/${p}/index.html`));
 const sinBarra = (nav) => nav.replace(/<!-- barra-sorteo [\s\S]*?<!-- \/barra-sorteo -->\n/, '');
 
 const stamp = (html, tag, content, file) => {

@@ -21,6 +21,8 @@ Cabecera de cada página:
   description: Meta descripción
   path: /galerias/
   preload: /video/galeria-hero-poster.jpg      (opcional)
+  robots: noindex, follow                      (opcional; sin él, la página se indexa)
+  cabecera: minima                             (opcional; ver cabecera_minima)
   -->
 
 Atajos dentro del contenido:
@@ -111,11 +113,32 @@ def tonos(body):
         return m.group(0) if n[0] % 2 else m.group(0).replace(f'class="{cls}"', f'class="{cls} tono"', 1)
     return re.sub(r'<section class="([^"]*)"', f, body)
 
+def cabecera_minima(html):
+    """El nav común solo con el logo: fuera la barra del sorteo, los enlaces, los botones y el
+    menú móvil. Sale de chrome-nav.html, así que el logo y la medición no se separan."""
+    for patron, por in ((r'<!-- barra-sorteo [\s\S]*?<!-- /barra-sorteo -->\n', ''),
+                        (r'\n  <div class="links">[\s\S]*?\n</div></nav>', '\n</div></nav>'),
+                        (r'\n<div class="menu-m"[\s\S]*\Z', '')):
+        html, n = re.subn(patron, por, html)
+        if n != 1: raise SystemExit(f'cabecera minima: chrome-nav.html ha cambiado, no encaja {patron}')
+    return html
+
+# Pie de las páginas con cabecera mínima: solo lo legal, sin el mapa del sitio ni otro enlace de registro.
+PIE_MINIMO = '''<footer style="border-top:1px solid var(--linea);padding:24px 0 32px;font-size:13.5px;color:var(--tinta-2)">
+  <div class="wrap" style="display:flex;gap:8px 20px;flex-wrap:wrap;justify-content:center">
+    <span>Positiva</span>
+    <a href="/aviso-legal/">Aviso legal</a>
+    <a href="/privacidad/">Privacidad</a>
+    <a href="/terminos/">Términos</a>
+  </div>
+</footer>'''
+
 def page(d, body):
     lang = d.get('lang', 'es')
     en = lang == 'en'
     robots = '' if INDEXABLE else ('<!-- Web nueva en pruebas: NO indexar. Ver scripts/new-web/gen.py -->\n'
                                    '<meta name="robots" content="noindex, nofollow">\n')
+    if d.get('robots'): robots = f'<meta name="robots" content="{d["robots"]}">\n'
     canon = d['path']
     pre = ''.join(f'<link rel="preload" href="{p.strip()}" as="image" fetchpriority="high">\n'
                   for p in d.get('preload', '').split(',') if p.strip())
@@ -125,6 +148,10 @@ def page(d, body):
     foot = enlaces(footer_en if en else footer)
     otra = ALT.get(canon)
     menu = enlaces(nav_en if en else nav)
+    # Página de campaña: solo el logo y el pie legal, sin positiva.js (menú, botón flotante, animaciones).
+    guion = f'<script src="{BASE}positiva.js" defer></script>\n'
+    if d.get('cabecera') == 'minima':
+        menu, foot, guion = cabecera_minima(menu), PIE_MINIMO, ''
     # Selector de idioma (cabecera, menú móvil y pie): todos al equivalente de ESTA página.
     if otra:
         cambia = lambda h: re.sub(r'href="[^"]*"( hreflang="(?:es|en)" lang="(?:es|en)" data-lang-switch)', lambda m: f'href="{otra}"' + m.group(1), h)
@@ -178,8 +205,7 @@ def page(d, body):
 {body}
 </main>
 {foot}
-<script src="{BASE}positiva.js" defer></script>
-</body>
+{guion}</body>
 </html>
 '''
 
