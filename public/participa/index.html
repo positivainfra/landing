@@ -119,11 +119,11 @@ nav.top{position:static} /* solo lleva el logo: no acompaña al scroll */
 @media(max-width:600px){.pt .btn{width:100%}.pt .fine{text-align:center}}
 </style>
 <div class="wrap"><section class="pt">
-  <span class="eyebrow">Sorteo · hasta el 5 de enero</span>
-  <h1>Gana un año de Positiva</h1>
-  <p class="lede">Entrega foto y vídeo a tus clientes con tu marca: galerías, revisión, archivos y portfolio. Sorteamos 1 plan Estudio y 2 planes Autor, de 12 meses cada uno.</p>
-  <div id="pt-abierto">
-    <a class="btn reg" href="https://app.positiva.studio/registro?utm_source=instagram&utm_medium=social&utm_campaign=sorteo-dic26" data-ev="sorteo-registro">Crear mi cuenta gratis</a>
+  <span class="eyebrow" data-hasta-fin>Sorteo · hasta el 5 de enero</span>
+  <h1 id="pt-h1">Gana un año de Positiva</h1>
+  <p class="lede" data-hasta-fin>Entrega foto y vídeo a tus clientes con tu marca: galerías, revisión, archivos y portfolio. Sorteamos 1 plan Estudio y 2 planes Autor, de 12 meses cada uno.</p>
+  <div data-hasta-fin>
+    <a class="btn reg" href="https://app.positiva.studio/registro?utm_source=instagram&utm_medium=social&utm_campaign=sorteo-dic26" data-ev="sorteo-registro" data-no-conv>Crear mi cuenta gratis</a>
     <p class="fine">Sin tarjeta. 15 GB gratis.</p>
     <h2>Cómo participar</h2>
     <ol>
@@ -135,20 +135,23 @@ nav.top{position:static} /* solo lleva el logo: no acompaña al scroll */
     <p class="nota">¿Quieres optar también al plan Estudio? Crea tu primera galería y genera su enlace para compartir.</p>
     <a class="btn ghost" href="https://www.instagram.com/reel/Dhdo5VMImcK/" target="_blank" rel="noopener" data-ev="sorteo-reel">Ver el reel</a>
   </div>
-  <p class="fin" id="pt-cerrado" hidden>El sorteo ha terminado. Anunciamos a los ganadores en <a href="https://www.instagram.com/positiva.studio_/" target="_blank" rel="noopener">Instagram</a>.</p>
+  <p class="fin" id="pt-cerrado" hidden>Anunciamos a los ganadores en <a href="https://www.instagram.com/positiva.studio_/" target="_blank" rel="noopener">Instagram</a>.</p>
+  <p class="bases"><span data-hasta-fin>Hasta el 5 de enero a las 23:59, hora peninsular. Ganadores, el 6 de enero. Mayores de 18 años residentes en España. Instagram no patrocina, avala ni administra este sorteo. </span><a href="/sorteo/">Bases completas</a></p>
   <script>
-  /* Desde el 06/01/2027 a las 00:00 de Madrid: el aviso en lugar del botón y los pasos. Corre antes del
-     primer pintado; con la página abierta a esa hora, cambia sola. La misma fecha que la barra del sorteo. */
+  /* Desde el 06/01/2027 a las 00:00 de Madrid: fuera todo lo que lleva data-hasta-fin, otro titular y el
+     aviso. Corre antes del primer pintado; con la página abierta a esa hora, cambia sola. La misma fecha
+     que la barra del sorteo. */
   (function(){
     var fin=Date.parse('2027-01-06T00:00:00+01:00');
     var mira=function(){if(Date.now()<fin)return;
-      document.getElementById('pt-abierto').hidden=true;document.getElementById('pt-cerrado').hidden=false};
+      document.querySelectorAll('[data-hasta-fin]').forEach(function(e){e.hidden=true});
+      document.getElementById('pt-h1').textContent='El sorteo ha terminado';
+      document.getElementById('pt-cerrado').hidden=false};
     mira();
     if(Date.now()<fin)setTimeout(mira,Math.min(fin-Date.now(),2147483647));
     document.addEventListener('visibilitychange',mira);addEventListener('pageshow',mira);
   })();
   </script>
-  <p class="bases">Hasta el 5 de enero a las 23:59, hora peninsular. Ganadores, el 6 de enero. Mayores de 18 años residentes en España. Instagram no patrocina, avala ni administra este sorteo. <a href="/sorteo/">Bases completas</a></p>
 </section></div>
 </main>
 <footer style="border-top:1px solid var(--linea);padding:24px 0 32px;font-size:13.5px;color:var(--tinta-2)">
